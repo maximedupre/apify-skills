@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Shorts Downloader"
+  short_description: "Download YouTube Shorts video and audio files"
+  default_prompt: "Use $youtube-shorts-downloader to download these public YouTube Shorts with sound."

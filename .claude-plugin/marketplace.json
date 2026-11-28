@@ -164,6 +164,14 @@
 				"./skills/viewstats"
 			],
 			"description": "Get Viewstats YouTube channel analytics via Apify"
+		},
+		{
+			"name": "youtube-shorts-downloader",
+			"source": "./",
+			"skills": [
+				"./skills/youtube-shorts-downloader"
+			],
+			"description": "Download YouTube Shorts video and audio files"
 		}
 	]
 }
