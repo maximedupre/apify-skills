@@ -1,0 +1,4 @@
+interface:
+  display_name: "WhatsApp Link Search"
+  short_description: "Find and check public WhatsApp invite links"
+  default_prompt: "Use $whatsapp-group-links to find public WhatsApp invite links for my topic."

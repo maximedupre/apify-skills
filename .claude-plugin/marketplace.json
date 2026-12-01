@@ -166,6 +166,14 @@
 			"description": "Get Viewstats YouTube channel analytics via Apify"
 		},
 		{
+			"name": "whatsapp-group-links",
+			"source": "./",
+			"skills": [
+				"./skills/whatsapp-group-links"
+			],
+			"description": "Find and check public WhatsApp invite links"
+		},
+		{
 			"name": "youtube-4k-videos",
 			"source": "./",
 			"skills": [

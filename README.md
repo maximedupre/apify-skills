@@ -26,6 +26,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [twitter-scraper](skills/twitter-scraper/SKILL.md) | Collect public X posts, profiles, networks, and trends |
 | [untappd-scraper](skills/untappd-scraper/SKILL.md) | Collect public Untappd beers, breweries, and venues |
 | [viewstats](skills/viewstats/SKILL.md) | Get Viewstats YouTube channel analytics via Apify |
+| [whatsapp-group-links](skills/whatsapp-group-links/SKILL.md) | Find and check public WhatsApp invite links |
 | [youtube-4k-videos](skills/youtube-4k-videos/SKILL.md) | Save YouTube videos, audio, and subtitles |
 | [youtube-shorts-downloader](skills/youtube-shorts-downloader/SKILL.md) | Download YouTube Shorts video and audio files |
 
