@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Videos Downloader with 4K Option"
+  short_description: "Save YouTube videos, audio, and subtitles"
+  default_prompt: "Use $youtube-4k-videos to check available versions and download the YouTube files I request."

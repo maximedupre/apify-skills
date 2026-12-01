@@ -166,6 +166,14 @@
 			"description": "Get Viewstats YouTube channel analytics via Apify"
 		},
 		{
+			"name": "youtube-4k-videos",
+			"source": "./",
+			"skills": [
+				"./skills/youtube-4k-videos"
+			],
+			"description": "Save YouTube videos, audio, and subtitles"
+		},
+		{
 			"name": "youtube-shorts-downloader",
 			"source": "./",
 			"skills": [
