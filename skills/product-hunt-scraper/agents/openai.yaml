@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Hunt Scraper"
+  short_description: "Track Product Hunt launches and research products"
+  default_prompt: "Use $product-hunt-scraper to collect yesterday’s top 20 Product Hunt launches with their ranks and links."

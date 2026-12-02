@@ -14,6 +14,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [instagram-reels-search-scraper](skills/instagram-reels-search-scraper/SKILL.md) | Search public Instagram Reels by keyword or hashtag |
 | [jefferson-parish-assessor](skills/jefferson-parish-assessor/SKILL.md) | Look up Jefferson Parish property assessor records |
 | [kick-clips](skills/kick-clips/SKILL.md) | Find, rank, and transcribe public Kick clips |
+| [product-hunt-scraper](skills/product-hunt-scraper/SKILL.md) | Track Product Hunt launches and research products |
 | [reddit-scraper](skills/reddit-scraper/SKILL.md) | Scrape Reddit posts, comments, subreddits, users |
 | [rottentomatoes](skills/rottentomatoes/SKILL.md) | Get Rotten Tomatoes scores, details, and reviews |
 | [snapchat-ads](skills/snapchat-ads/SKILL.md) | Scrape Snapchat ads, political ads, creator content |

@@ -70,6 +70,14 @@
 			"description": "Find, rank, and transcribe public Kick clips"
 		},
 		{
+			"name": "product-hunt-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/product-hunt-scraper"
+			],
+			"description": "Track Product Hunt launches and research products"
+		},
+		{
 			"name": "reddit-scraper",
 			"source": "./",
 			"skills": [
