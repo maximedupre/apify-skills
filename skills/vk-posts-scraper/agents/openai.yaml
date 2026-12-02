@@ -1,0 +1,4 @@
+interface:
+  display_name: "VK Posts Scraper"
+  short_description: "Collect public VK posts and engagement"
+  default_prompt: "Use $vk-posts-scraper to collect public VK posts and summarize their engagement."
