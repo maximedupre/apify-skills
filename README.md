@@ -30,6 +30,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [whatsapp-group-links](skills/whatsapp-group-links/SKILL.md) | Find and check public WhatsApp invite links |
 | [youtube-4k-videos](skills/youtube-4k-videos/SKILL.md) | Save YouTube videos, audio, and subtitles |
 | [youtube-shorts-downloader](skills/youtube-shorts-downloader/SKILL.md) | Download YouTube Shorts video and audio files |
+| [youtube-video-details](skills/youtube-video-details/SKILL.md) | Get YouTube video stats, captions, and comments |
 
 ## Installation
 

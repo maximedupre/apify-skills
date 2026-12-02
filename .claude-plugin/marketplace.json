@@ -196,6 +196,14 @@
 				"./skills/youtube-shorts-downloader"
 			],
 			"description": "Download YouTube Shorts video and audio files"
+		},
+		{
+			"name": "youtube-video-details",
+			"source": "./",
+			"skills": [
+				"./skills/youtube-video-details"
+			],
+			"description": "Get YouTube video stats, captions, and comments"
 		}
 	]
 }
