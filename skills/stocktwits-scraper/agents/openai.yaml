@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stocktwits Scraper"
+  short_description: "Collect Stocktwits posts, trends, and ticker sentiment"
+  default_prompt: "Use $stocktwits-scraper to collect the top 20 trending Stocktwits equities."

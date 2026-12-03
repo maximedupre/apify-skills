@@ -126,6 +126,14 @@
 			"description": "Get Spotify track data and MP3 links from URLs or searches"
 		},
 		{
+			"name": "stocktwits-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/stocktwits-scraper"
+			],
+			"description": "Collect Stocktwits posts, trends, and ticker sentiment"
+		},
+		{
 			"name": "storygraph",
 			"source": "./",
 			"skills": [
