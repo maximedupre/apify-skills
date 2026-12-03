@@ -70,6 +70,14 @@
 			"description": "Find, rank, and transcribe public Kick clips"
 		},
 		{
+			"name": "pinterest-video-downloader",
+			"source": "./",
+			"skills": [
+				"./skills/pinterest-video-downloader"
+			],
+			"description": "Find Pinterest videos and direct media links"
+		},
+		{
 			"name": "product-hunt-scraper",
 			"source": "./",
 			"skills": [

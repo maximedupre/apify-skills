@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pinterest Downloader"
+  short_description: "Find Pinterest videos and direct media links"
+  default_prompt: "Use $pinterest-video-downloader to find Pinterest videos or get file links for public pins."
