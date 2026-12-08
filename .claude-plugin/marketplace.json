@@ -22,6 +22,14 @@
 			"description": "Download Bilibili videos, audio and details"
 		},
 		{
+			"name": "biolink",
+			"source": "./",
+			"skills": [
+				"./skills/biolink"
+			],
+			"description": "Collect bio-link and TikTok profiles and contacts"
+		},
+		{
 			"name": "douyin-creator-profiles",
 			"source": "./",
 			"skills": [

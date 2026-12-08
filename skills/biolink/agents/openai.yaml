@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bio-Link Scraper"
+  short_description: "Collect bio-link and TikTok profiles and contacts"
+  default_prompt: "Use $biolink to collect public profile details and links from the supplied profiles."
