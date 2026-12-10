@@ -10,6 +10,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [bilibili-video-downloader](skills/bilibili-video-downloader/SKILL.md) | Download Bilibili videos, audio and details |
 | [biolink](skills/biolink/SKILL.md) | Collect bio-link and TikTok profiles and contacts |
 | [douyin-creator-profiles](skills/douyin-creator-profiles/SKILL.md) | Collect public Douyin creator profiles and posts |
+| [github-scraper](skills/github-scraper/SKILL.md) | Get GitHub repos, trending, profiles, and contributor emails |
 | [google-drive-downloader](skills/google-drive-downloader/SKILL.md) | Preview or download public Google Drive folders |
 | [handshake-jobs-scraper](skills/handshake-jobs-scraper/SKILL.md) | Collect public Handshake jobs, pay, and employers |
 | [instagram-reels-search-scraper](skills/instagram-reels-search-scraper/SKILL.md) | Search public Instagram Reels by keyword or hashtag |

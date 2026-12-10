@@ -38,6 +38,14 @@
 			"description": "Collect public Douyin creator profiles and posts"
 		},
 		{
+			"name": "github-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/github-scraper"
+			],
+			"description": "Get GitHub repos, trending, profiles, and contributor emails"
+		},
+		{
 			"name": "google-drive-downloader",
 			"source": "./",
 			"skills": [

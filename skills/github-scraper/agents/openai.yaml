@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Scraper"
+  short_description: "Get GitHub repos, trending, profiles, and contributor emails"
+  default_prompt: "Use $github-scraper to find popular Python web scraping repositories on GitHub with their stars and topics."
