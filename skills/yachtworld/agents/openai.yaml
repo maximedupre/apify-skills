@@ -1,0 +1,4 @@
+interface:
+  display_name: "YachtWorld Boats Scraper: Listings, Prices, Specs & Broker Info"
+  short_description: "Get YachtWorld boat listings, prices, specs, and brokers"
+  default_prompt: "Use $yachtworld to find used Beneteau sailboats for sale on YachtWorld with prices and broker contacts."

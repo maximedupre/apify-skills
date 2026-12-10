@@ -230,6 +230,14 @@
 			"description": "Find and check public WhatsApp invite links"
 		},
 		{
+			"name": "yachtworld",
+			"source": "./",
+			"skills": [
+				"./skills/yachtworld"
+			],
+			"description": "Get YachtWorld boat listings, prices, specs, and brokers"
+		},
+		{
 			"name": "youtube-4k-videos",
 			"source": "./",
 			"skills": [

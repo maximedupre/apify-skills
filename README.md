@@ -34,6 +34,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [viewstats](skills/viewstats/SKILL.md) | Get Viewstats YouTube channel analytics via Apify |
 | [vk-posts-scraper](skills/vk-posts-scraper/SKILL.md) | Collect public VK posts and engagement |
 | [whatsapp-group-links](skills/whatsapp-group-links/SKILL.md) | Find and check public WhatsApp invite links |
+| [yachtworld](skills/yachtworld/SKILL.md) | Get YachtWorld boat listings, prices, specs, and brokers |
 | [youtube-4k-videos](skills/youtube-4k-videos/SKILL.md) | Save YouTube videos, audio, and subtitles |
 | [youtube-shorts-downloader](skills/youtube-shorts-downloader/SKILL.md) | Download YouTube Shorts video and audio files |
 | [youtube-video-details](skills/youtube-video-details/SKILL.md) | Get YouTube video stats, captions, and comments |
