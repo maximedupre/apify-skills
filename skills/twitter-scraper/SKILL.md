@@ -1,6 +1,6 @@
 ---
 name: twitter-scraper
-description: "Collects public X posts, profiles, network members, and trends in an Apify dataset. Use when searching Twitter/X posts by topic or author, fetching known posts, conversations, or public source URLs, finding public accounts by name or handle, listing followers or retweeters, or comparing trending topics by region or city."
+description: "Collects public X posts, profiles, network members, and trends in an Apify dataset. Use when searching Twitter/X posts by topic or author, fetching known posts, posts that quote a post, conversations, or public source URLs, finding public accounts by name or handle, listing followers or retweeters, or comparing trending topics by region or city."
 ---
 
 # Twitter (X) Scraper
@@ -11,7 +11,7 @@ Choose one workflow below and save its JSON input as `input.json`. Set `maxNbIte
 
 ## Run the Actor
 
-Run the following in a shell with `curl`, `jq`, and `APIFY_TOKEN` set in the environment. The Actor collects public data without an X login. The commands start a run, print its ID, wait for a terminal status, and save the dataset as `results.json`.
+Run the following in a shell with `curl`, `jq`, and `APIFY_TOKEN` set in the environment. You do not need an X login. The commands start a run, print its ID, wait for a terminal status, and save the dataset as `results.json`.
 
 ```sh
 (
@@ -57,13 +57,23 @@ If polling is interrupted, resume the GET requests with the same run ID to avoid
 
 ## Fetch exact public posts
 
-1. Replace the example URL in `directPostUrls` with the public post URLs or numeric post IDs as strings. Exact lookup ignores search filters.
+1. Replace the example URL in `quotedPostIds` with the public post URLs or numeric post IDs as strings. Exact lookup ignores search filters.
 
    ```json
-   {"target":"searchPosts","postDiscoveryMethod":"directPosts","directPostUrls":["https://x.com/NASA/status/2110798512795377741"],"maxNbItemsToScrape":1}
+   {"target":"searchPosts","postDiscoveryMethod":"directPosts","quotedPostIds":["https://x.com/NASA/status/2110798512795377741"],"maxNbItemsToScrape":1}
    ```
 
 2. Set the row limit to at least the number of distinct requested posts and run the Actor. Match `postId` to the requested IDs, including the digits after `/status/` in each URL. Return the matching post details and list any requested IDs absent from the dataset.
+
+## Find public posts that quote a post
+
+1. Replace the example with the public post URLs or numeric post IDs to check. Quote search uses the same `quotedPostIds` list as exact lookup. Use the [post search filters](references/posts.md) to choose `startDate` when the quotes may be older than 30 days.
+
+   ```json
+   {"target":"searchPosts","postDiscoveryMethod":"quotedPostIds","quotedPostIds":["https://x.com/NASA/status/2110798512795377741"],"maxNbItemsToScrape":20}
+   ```
+
+2. Run the Actor. Return the quote posts with `postUrl`, `postText`, and `postDateTime`. `quotedPost.postId` gives the post each row quotes, and `sourceInput` gives the submitted URL or ID that found it. Set `postsPerTarget` to cap the quotes for each post when you supply many posts.
 
 ## Find public posts in a conversation
 
@@ -104,7 +114,7 @@ If polling is interrupted, resume the GET requests with the same run ID to avoid
 
 ## Sample a public account's network
 
-1. Replace `NASA` with the account to sample. Use `followers` for accounts that follow it or `following` for accounts it follows. For a public post's retweeters, use `retweeters` and supply its URL or ID in `retweeterPostUrlsOrIds` instead of `profileLookupTargets`.
+1. Replace `NASA` with the account to sample. Use `followers` for accounts that follow it or `following` for accounts it follows. For a public post's retweeters, use `retweeters` and supply its URL or ID in `quotedPostIds` instead of `profileLookupTargets`.
 
    ```json
    {"target":"searchProfiles","profileDiscoveryMethod":"followers","profileLookupTargets":["NASA"],"maxNbItemsToScrape":20}
