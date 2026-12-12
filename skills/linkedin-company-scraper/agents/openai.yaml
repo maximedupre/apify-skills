@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bulk LinkedIn Company Scraper"
+  short_description: "Scrape public LinkedIn company pages in bulk"
+  default_prompt: "Use $linkedin-company-scraper to get LinkedIn company profiles for my list of companies."

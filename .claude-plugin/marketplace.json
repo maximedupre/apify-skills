@@ -94,6 +94,14 @@
 			"description": "Find, rank, and transcribe public Kick clips"
 		},
 		{
+			"name": "linkedin-company-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/linkedin-company-scraper"
+			],
+			"description": "Scrape public LinkedIn company pages in bulk"
+		},
+		{
 			"name": "pinterest-video-downloader",
 			"source": "./",
 			"skills": [
