@@ -1,0 +1,4 @@
+interface:
+  display_name: "Allegro Scraper: Products, Prices & Seller Listings"
+  short_description: "Compare Allegro offers and collect seller data and reviews"
+  default_prompt: "Use $allegro-scraper to compare prices for new coffee grinders on Allegro Poland and link to each offer."

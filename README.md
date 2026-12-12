@@ -6,6 +6,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 
 | Skill | What it does |
 | --- | --- |
+| [allegro-scraper](skills/allegro-scraper/SKILL.md) | Compare Allegro offers and collect seller data and reviews |
 | [amazon-keywords-discovery-tool](skills/amazon-keywords-discovery-tool/SKILL.md) | Expand seeds into Amazon autocomplete keywords |
 | [bilibili-video-downloader](skills/bilibili-video-downloader/SKILL.md) | Download Bilibili videos, audio and details |
 | [biolink](skills/biolink/SKILL.md) | Collect bio-link and TikTok profiles and contacts |
