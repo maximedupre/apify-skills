@@ -1,82 +1,89 @@
 ---
 name: handshake-jobs-scraper
-description: "Collects public Handshake job listings (title, employer, pay, locations, workplace, dates, full descriptions) by keyword, location, search URL, job URL, or job ID by running the Handshake Jobs Scraper Apify Actor. Use when the user wants Handshake internships or entry-level jobs, remote Handshake jobs, Handshake salary data, hiring research on named employers, or a lookup of specific Handshake job IDs."
+description: "Collects public Handshake job listings (title, employer, pay, locations, workplace, dates, full descriptions) by keyword, location, search URL, job URL, or job ID by running the Handshake Jobs Scraper Apify Actor. Use when the user wants Handshake internships or entry-level jobs, alerts for new Handshake jobs, remote Handshake jobs, Handshake salary data, hiring research on named employers, or a lookup of specific Handshake job IDs."
 metadata:
   actor: "maximedupre/handshake-jobs-scraper"
 ---
 
 # Handshake Jobs Scraper
 
-Runs the Apify Actor `maximedupre~handshake-jobs-scraper` with curl. Input is keywords, locations, Handshake links, or job IDs plus filters. Output is one dataset row per unique public job. No Handshake login is needed. Store page: https://apify.com/maximedupre/handshake-jobs-scraper?fpr=qn4m5w
+Runs the Apify Actor `maximedupre~handshake-jobs-scraper` with curl. Input is keywords, locations, Handshake links, or job IDs plus filters. Output is one dataset row per unique public job. No Handshake login is needed. See the [Store page](https://apify.com/maximedupre/handshake-jobs-scraper?fpr=qn4m5w).
 
-Requires the `APIFY_TOKEN` environment variable. All use cases share the run steps below.
+Requires the `APIFY_TOKEN` environment variable. All use cases share the run steps below. For field types and meanings, read [output fields](references/output-fields.md).
 
 ## Run the Actor
 
 1. Start the run with the use case's input. Save `data.id` and `data.defaultDatasetId` from the response.
    ```bash
-   curl -s -X POST "https://api.apify.com/v2/acts/maximedupre~handshake-jobs-scraper/runs" \
+   curl -fsS -X POST "https://api.apify.com/v2/acts/maximedupre~handshake-jobs-scraper/runs" \
      -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
-     -d '{"keywords":["data analyst"],"maxDiscoveryItems":50}'
+     -d '{"search":{"keywords":["data analyst"]},"maxDiscoveryItems":50}'
    ```
 2. Poll until `data.status` is `SUCCEEDED`, `FAILED`, `ABORTED`, or `TIMED-OUT`. Wait 10 seconds between polls.
    ```bash
-   curl -s "https://api.apify.com/v2/actor-runs/<runId>" -H "Authorization: Bearer $APIFY_TOKEN"
+   curl -fsS "https://api.apify.com/v2/actor-runs/<runId>" -H "Authorization: Bearer $APIFY_TOKEN"
    ```
-3. On `SUCCEEDED`, fetch the rows.
+3. Fetch the rows after any terminal status.
    ```bash
-   curl -s "https://api.apify.com/v2/datasets/<defaultDatasetId>/items?format=json" -H "Authorization: Bearer $APIFY_TOKEN"
+   curl -fsS "https://api.apify.com/v2/datasets/<defaultDatasetId>/items?format=json" -H "Authorization: Bearer $APIFY_TOKEN"
    ```
 4. Done when the status is terminal and the dataset is fetched. On any other terminal status, follow the failed-run entry in Gotchas.
 
-Every input field: https://apify.com/maximedupre/handshake-jobs-scraper/input-schema?fpr=qn4m5w. Always set `maxDiscoveryItems`; unset or `0` means every matching job, which can be a very long, costly run.
+Choose one `discoveryMethod` per run. Use `search` for terms, `urls` for links or `jobIds` for IDs. The Actor infers the method only when one input group is populated. Set a positive `maxDiscoveryItems` to cap saved jobs. An omitted or zero limit allows all matches and can be costly. Check the [input schema](https://apify.com/maximedupre/handshake-jobs-scraper/input-schema?fpr=qn4m5w) for all options and the [API tab](https://apify.com/maximedupre/handshake-jobs-scraper/api?fpr=qn4m5w) for other endpoints.
 
-## Use case 1: Search jobs by keyword, location, or role
+## Search jobs by keyword, location, or role
 
-For job lists, internship and co-op searches, or remote-job lists.
-
-1. Turn the request into input: `keywords` (any term can match), `locations` (full labels such as `Austin, Texas, United States`), `roleCategories` (exact Handshake names), and `maxDiscoveryItems`.
-2. Add filters the user asked for: `employmentTypes` (`internship`, `full-time`, `part-time`, `co-op`), `workplace` (`remote`, `hybrid`, `on-site`), `postedWithinDays`, `countries`, `workTypes`.
+1. Put terms under `search`. Use `keywords` for alternative terms, `locations` for cities or regions and `roleCategories` for Handshake role names or slugs. Empty search lists trigger a software engineer search.
+2. Add job filters at the top level. Use `internshipsOnly` to search internship pages and `postingKind` to require an internship label. Use `includeRemote` to add remote listings and `workplace` to restrict results.
    ```json
-   {"keywords":["marketing"],"employmentTypes":["internship"],"workplace":"remote","postedWithinDays":30,"maxDiscoveryItems":100}
+   {"search":{"keywords":["marketing"]},"internshipsOnly":true,"postingKind":"internship","includeRemote":true,"workplace":"remote","postedWithinDays":30,"maxDiscoveryItems":100}
    ```
-3. Run the Actor (steps above).
-4. Present the rows as the user asks, such as a table of `title`, `employer.name`, `locations`, `workplace`, `postedAt`, `url`. For field meanings, read [references/output-fields.md](references/output-fields.md).
-5. If the result is small or empty, loosen the filters before concluding there are no jobs (see Gotchas).
+3. Run the Actor. Present each match with `title`, `employer.name`, `locations[].label`, `workplace`, `postedAt` and `url` where available.
+4. If few jobs match, report the filters used. Keep any broader search results separate.
 
-## Use case 2: Salary and pay analysis
+## Compare published pay
 
-For comparing published pay across roles, employers, or places.
-
-1. Run a search as in use case 1. Add `compensationFilter` for a minimum, for example `{"amount":25,"currency":"USD","cadence":"hour"}`, or `payPeriods` to keep only one pay period.
-2. Read `compensation.minAmount`, `maxAmount`, `currency`, and `cadence` from each row. Many jobs publish no pay, so report how many rows have pay and how many do not.
-3. Group by `cadence` and `currency` before computing ranges or averages. The Actor does not convert between them.
-
-## Use case 3: Employer hiring research
-
-For seeing what named employers hire for, and optionally their public contact data.
-
-1. Put the employer names in `employers` and set `maxDiscoveryItems`. Add `keywords` or `locations` to narrow, because Handshake search starts from those, not from the employer name.
-2. For contact data, set `includeEmployerEmails`, `includeEmployerPhones`, `includeEmployerSocialProfiles`, or `includeEmployerPaymentTechnologies` to `true`. Each adds a charge per saved value, so enable only what the user needs and keep the matching `maxEmployer...` limit low. Default memory rises to 512 MB when any is on.
-3. Run the Actor, then group rows by `employer.name`. Count jobs, list `roleTypes` and `locations`, and include the employer fields requested.
-
-## Use case 4: Specific jobs from links or IDs
-
-For refreshing known jobs, or collecting jobs from a Handshake search page the user already has.
-
-1. Put job IDs in `jobIds` (one per item) and Handshake links in `startUrls` as `{"url":"..."}` objects. Search links `https://joinhandshake.com/find-jobs/<city>/` and job links `https://app.joinhandshake.com/public/jobs/<id>` both work.
+1. Choose a search. Before setting a pay threshold or measuring disclosure, read [pay filters](references/pay.md).
    ```json
-   {"jobIds":["11529531"],"startUrls":[{"url":"https://joinhandshake.com/find-jobs/san-antonio-tx/"}],"maxDiscoveryItems":20}
+   {"search":{"keywords":["data analyst"]},"compensationFilter":{"amount":25,"currency":"USD","cadence":"hour"},"maxDiscoveryItems":50}
    ```
-2. Run the Actor. Duplicates across all sources are returned once.
-3. Match each requested ID against the rows' `id` and tell the user which ones are missing. Keyword, location, and job filters also apply to links and IDs, so leave them empty when the user wants every listed job.
+2. Run the Actor. Count rows with and without pay.
+3. Group by `compensation.cadence` and `compensation.currency` before comparing minimum and maximum amounts.
+
+## Research employer hiring
+
+1. Select the search scope and put full or partial names in `employers`. This filters the search results, so counts apply only to that scope.
+   ```json
+   {"search":{"locations":["Honolulu"]},"employers":["Department of Education"],"includeEmployerCareersLink":true,"maxDiscoveryItems":10}
+   ```
+2. Enable only requested employer details. For careers links, contact or technology options and their charges, read [references/employer-options.md](references/employer-options.md) before running.
+3. Run the Actor and group by `employer.name`. Count jobs, list `roleTypes` and locations, and include requested employer fields.
+
+## Collect jobs from links or IDs
+
+1. Before preparing links or IDs, read [Handshake links and IDs](references/links.md). Put links in `startUrls`.
+   ```json
+   {"discoveryMethod":"urls","startUrls":[{"url":"https://joinhandshake.com/find-jobs/san-antonio-tx/"}],"maxDiscoveryItems":20}
+   ```
+2. For numeric IDs, use a separate input.
+   ```json
+   {"discoveryMethod":"jobIds","jobIds":["11529531"],"maxDiscoveryItems":1}
+   ```
+3. Run the Actor for each applicable input. Merge rows by `id` and report missing requested IDs separately.
+
+## Monitor a search for new jobs
+
+1. Before starting or changing a monitor, read [search history](references/monitoring.md). Choose the search and monitoring mode.
+   ```json
+   {"search":{"roleCategories":["Accounting"]},"monitoring":"new","maxDiscoveryItems":50}
+   ```
+2. Run the Actor and report returned jobs with their IDs, links and available posting dates.
+3. Repeat the same search on each requested check.
 
 ## Gotchas
 
-- Run log: `curl -s "https://api.apify.com/v2/actor-runs/<runId>/log" -H "Authorization: Bearer $APIFY_TOKEN"`. Lines such as `Could not read <link>. Processing continues.` name a link or value that gave no jobs.
-- A failed run: a run can end `FAILED` with 0 rows and the message `Could not finish reading Handshake jobs. Please try again.`, and the log gives no reason. Retry once. If it fails again, report the run's `statusMessage` to the user and suggest the Actor issues tab: https://apify.com/maximedupre/handshake-jobs-scraper/issues?fpr=qn4m5w
-- A filter excludes any job that lacks the value it checks (for example `postedWithinDays` drops jobs with no posting date, and `compensationFilter` drops jobs without pay). Many filters together can give 0 rows.
-- A public search page can expose fewer jobs than its displayed total. A search link can return only what the page makes public.
-- Fields Handshake does not publish are absent from the row, not `null`. Check a field exists before using it.
-- Cost: a small per-run start fee plus a price per saved job, plus extra per saved employer value when those options are on. For current prices, read https://apify.com/maximedupre/handshake-jobs-scraper/pricing?fpr=qn4m5w before large runs.
-- API details beyond this skill: https://apify.com/maximedupre/handshake-jobs-scraper/api?fpr=qn4m5w
+- Check warnings even on success. A read or save warning can mean partial results. Inspect the log with `curl -fsS "https://api.apify.com/v2/actor-runs/<runId>/log" -H "Authorization: Bearer $APIFY_TOKEN"`.
+- For a failed, aborted or timed-out run, mark saved rows as partial. Report the run ID, status, row count and relevant log lines if `statusMessage` is empty. A generic read error with zero rows leaves the number of matches unknown. Check the budget before retrying because another run can incur charges.
+- Filters such as `postedWithinDays` exclude jobs missing the required value. A public listing can expose fewer jobs than its displayed total.
+- Check optional fields before use. `compactDetails` drops HTML and the employer summary, `maxDescriptionLength` limits plain text and `omitEmptyValues` removes empty fields.
+- Check [pricing](https://apify.com/maximedupre/handshake-jobs-scraper/pricing?fpr=qn4m5w) for saved jobs and optional employer details before estimating costs.
