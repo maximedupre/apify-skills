@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spotify Track Play Count Scraper"
+  short_description: "Check Spotify track plays, album totals and chart changes"
+  default_prompt: "Use $spotify-track-play-counts to check my Spotify tracks and report changes since the last saved counts."
