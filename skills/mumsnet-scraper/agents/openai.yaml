@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mumsnet Scraper - Threads, Replies & Keyword Search"
+  short_description: "Get Mumsnet Talk threads and posts by keyword, board, or link"
+  default_prompt: "Use $mumsnet-scraper to find what Mumsnet parents say about a topic."
