@@ -59,10 +59,10 @@ See the [Actor Store page](https://apify.com/maximedupre/stocktwits-scraper?fpr=
 
 ## Compare ticker sentiment
 
-1. List the tickers to compare. This example requests reports for two tickers.
+1. List the tickers to compare and choose `sentimentSampleSize`, the number of recent posts to count per ticker (30 to 1,000; empty uses 30). A larger sample covers a longer period. This example requests reports for two tickers with 100 posts each.
 
    ```json
-   {"resultType":"ticker-sentiment","symbols":["AAPL","TSLA"]}
+   {"resultType":"ticker-sentiment","symbols":["AAPL","TSLA"],"sentimentSampleSize":100}
    ```
 
 2. Run the Actor with this input.
