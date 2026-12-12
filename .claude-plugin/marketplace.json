@@ -254,6 +254,14 @@
 			"description": "Save YouTube videos, audio, and subtitles"
 		},
 		{
+			"name": "youtube-channel-search-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/youtube-channel-search-scraper"
+			],
+			"description": "Find YouTube channels and creators by keyword or seed channel"
+		},
+		{
 			"name": "youtube-shorts-downloader",
 			"source": "./",
 			"skills": [
