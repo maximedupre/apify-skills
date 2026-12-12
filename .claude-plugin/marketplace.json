@@ -278,6 +278,14 @@
 			"description": "Get YachtWorld boat listings, prices, specs, and brokers"
 		},
 		{
+			"name": "yandex-eda",
+			"source": "./",
+			"skills": [
+				"./skills/yandex-eda"
+			],
+			"description": "Get Yandex Eda menu items, prices, and restaurant data"
+		},
+		{
 			"name": "youtube-4k-videos",
 			"source": "./",
 			"skills": [

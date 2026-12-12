@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yandex Eda Scraper: Яндекс Еда Menus, Prices & Restaurant Data"
+  short_description: "Get Yandex Eda menu items, prices, and restaurant data"
+  default_prompt: "Use $yandex-eda to get menu items and prices from Yandex Eda restaurants in Москва."
