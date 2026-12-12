@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta Branded Content & Paid Partnerships Scraper"
+  short_description: "Find paid partnerships on Instagram and Facebook"
+  default_prompt: "Use $meta-branded-content to find the creators that nike paid on Instagram this year."

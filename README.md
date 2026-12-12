@@ -18,6 +18,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [jefferson-parish-assessor](skills/jefferson-parish-assessor/SKILL.md) | Look up Jefferson Parish property assessor records |
 | [kick-clips](skills/kick-clips/SKILL.md) | Find, rank, and transcribe public Kick clips |
 | [linkedin-company-scraper](skills/linkedin-company-scraper/SKILL.md) | Scrape public LinkedIn company pages in bulk |
+| [meta-branded-content](skills/meta-branded-content/SKILL.md) | Find paid partnerships on Instagram and Facebook |
 | [mumsnet-scraper](skills/mumsnet-scraper/SKILL.md) | Get Mumsnet Talk threads and posts by keyword, board, or link |
 | [pinterest-video-downloader](skills/pinterest-video-downloader/SKILL.md) | Find Pinterest videos and direct media links |
 | [product-hunt-scraper](skills/product-hunt-scraper/SKILL.md) | Track Product Hunt launches and research products |
