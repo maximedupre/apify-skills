@@ -54,7 +54,7 @@ For a new run, leave `APIFY_RUN_ID` unset. If polling stops, set it to the print
 1. Choose the leaderboard period. For yesterday's top 20, use this input:
 
    ```json
-   {"target":"daily","startDaysAgo":1,"sortBy":"ranking","maxNbItemsToScrape":20}
+   {"target":"daily","startDate":"1","sortBy":"ranking","maxNbItemsToScrape":20}
    ```
 
 2. Read [leaderboard input](references/leaderboard-input.md) for a fixed date or a weekly, monthly, or yearly leaderboard. Then run the Actor.
@@ -85,6 +85,8 @@ For a new run, leave `APIFY_RUN_ID` unset. If polling stops, set it to the print
 ## Gotchas
 
 - Leave `sortBy` unset for category, topic, keyword, and direct product or launch lookups. Sorting is for leaderboards and is incompatible with including promoted listings. When sorting a URL list, the Actor skips product and launch entries in that list.
+- Rank data for a period that has not ended is provisional. Product Hunt hides `dayRank` and vote counts from 00:00 to 04:00 Pacific time, so the Actor leaves those fields out then. An `awards` badge can appear before its day, week, month, or year ends, and its rank can still change. Run after the period ends when the user needs final ranks.
+- `launchesCount` is Product Hunt's own count and can be `0` or lower than `launchNumber`. Use `launchNumber` for a launch's place in the product history, and set `shouldIncludeLaunches` to `true` when the user needs the actual launch list.
 - Treat empty fields as unavailable. When joining runs, use `url` to identify a launch because several launches can share a `productId`.
 
 [Actor Store page](https://apify.com/maximedupre/product-hunt-scraper?fpr=qn4m5w)
