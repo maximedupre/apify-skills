@@ -1,4 +1,4 @@
 interface:
-  display_name: "Trendyol Scraper"
+  display_name: "Trendyol Scraper: Products, Reviews & Seller Emails"
   short_description: "Collect Trendyol listings, prices, and reviews"
   default_prompt: "Use $trendyol-scraper to collect Trendyol listings, track changes, or export reviews."
