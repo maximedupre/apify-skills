@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram User Search Scraper"
+  short_description: "Find public Instagram accounts by keyword with contact data"
+  default_prompt: "Use $instagram-user-search-scraper to find public Instagram fitness coach accounts with 10k to 100k followers."

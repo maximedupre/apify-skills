@@ -86,6 +86,14 @@
 			"description": "Search public Instagram Reels by keyword or hashtag"
 		},
 		{
+			"name": "instagram-user-search-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/instagram-user-search-scraper"
+			],
+			"description": "Find public Instagram accounts by keyword with contact data"
+		},
+		{
 			"name": "jefferson-parish-assessor",
 			"source": "./",
 			"skills": [
