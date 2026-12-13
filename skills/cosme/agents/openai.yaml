@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cosme Review Scraper"
+  short_description: "Get @cosme beauty reviews with rating, age, and skin type"
+  default_prompt: "Use $cosme to get @cosme reviews of the top products in the @cosme ranking."

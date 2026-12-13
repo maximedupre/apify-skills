@@ -10,6 +10,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [amazon-keywords-discovery-tool](skills/amazon-keywords-discovery-tool/SKILL.md) | Expand seeds into Amazon autocomplete keywords |
 | [bilibili-video-downloader](skills/bilibili-video-downloader/SKILL.md) | Download Bilibili videos, audio and details |
 | [biolink](skills/biolink/SKILL.md) | Collect bio-link and TikTok profiles and contacts |
+| [cosme](skills/cosme/SKILL.md) | Get @cosme beauty reviews with rating, age, and skin type |
 | [douyin-creator-profiles](skills/douyin-creator-profiles/SKILL.md) | Collect public Douyin creator profiles and posts |
 | [facebook-page-video-downloader](skills/facebook-page-video-downloader/SKILL.md) | Export public Facebook Page videos, Reels, and links |
 | [github-scraper](skills/github-scraper/SKILL.md) | Get GitHub repos, trending, profiles, and contributor emails |

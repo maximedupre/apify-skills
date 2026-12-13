@@ -38,6 +38,14 @@
 			"description": "Collect bio-link and TikTok profiles and contacts"
 		},
 		{
+			"name": "cosme",
+			"source": "./",
+			"skills": [
+				"./skills/cosme"
+			],
+			"description": "Get @cosme beauty reviews with rating, age, and skin type"
+		},
+		{
 			"name": "douyin-creator-profiles",
 			"source": "./",
 			"skills": [
