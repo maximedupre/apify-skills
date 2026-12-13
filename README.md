@@ -14,6 +14,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [github-scraper](skills/github-scraper/SKILL.md) | Get GitHub repos, trending, profiles, and contributor emails |
 | [google-drive-downloader](skills/google-drive-downloader/SKILL.md) | Preview or download public Google Drive folders |
 | [handshake-jobs-scraper](skills/handshake-jobs-scraper/SKILL.md) | Collect public Handshake jobs, pay, and employers |
+| [har](skills/har/SKILL.md) | Find Texas homes and agents on HAR.com with prices and contacts |
 | [instagram-reels-search-scraper](skills/instagram-reels-search-scraper/SKILL.md) | Search public Instagram Reels by keyword or hashtag |
 | [jefferson-parish-assessor](skills/jefferson-parish-assessor/SKILL.md) | Look up Jefferson Parish property assessor records |
 | [kick-clips](skills/kick-clips/SKILL.md) | Find, rank, and transcribe public Kick clips |

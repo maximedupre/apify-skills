@@ -1,0 +1,4 @@
+interface:
+  display_name: "HAR.com Texas Real Estate Scraper"
+  short_description: "Find Texas homes and agents on HAR.com with prices and contacts"
+  default_prompt: "Use $har to list homes for sale in Houston ZIP 77002 under $400,000 with price, size and taxes."

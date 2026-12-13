@@ -70,6 +70,14 @@
 			"description": "Collect public Handshake jobs, pay, and employers"
 		},
 		{
+			"name": "har",
+			"source": "./",
+			"skills": [
+				"./skills/har"
+			],
+			"description": "Find Texas homes and agents on HAR.com with prices and contacts"
+		},
+		{
 			"name": "instagram-reels-search-scraper",
 			"source": "./",
 			"skills": [
