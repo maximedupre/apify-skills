@@ -1,0 +1,4 @@
+interface:
+  display_name: "Facebook Page Video Downloader"
+  short_description: "Export public Facebook Page videos, Reels, and links"
+  default_prompt: "Use $facebook-page-video-downloader to export the latest public videos from a Facebook Page."
