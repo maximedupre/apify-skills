@@ -33,6 +33,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [storygraph](skills/storygraph/SKILL.md) | Scrape StoryGraph ratings, moods and warnings |
 | [tiktok-live-search-scraper](skills/tiktok-live-search-scraper/SKILL.md) | Find TikTok LIVE rooms and daily creator rankings |
 | [tiktok-shop-shops](skills/tiktok-shop-shops/SKILL.md) | Rank TikTok Shop shops by sales or keyword |
+| [toutiao-articles-and-videos](skills/toutiao-articles-and-videos/SKILL.md) | Get Toutiao articles, videos, and comments as data |
 | [trendyol-scraper](skills/trendyol-scraper/SKILL.md) | Collect Trendyol listings, prices, and reviews |
 | [twitter-lists](skills/twitter-lists/SKILL.md) | Scrape X lists: members, tweets, details |
 | [twitter-scraper](skills/twitter-scraper/SKILL.md) | Collect public X posts, profiles, networks, and trends |

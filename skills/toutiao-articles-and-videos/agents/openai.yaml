@@ -1,0 +1,4 @@
+interface:
+  display_name: "Toutiao 今日头条 Scraper - Articles, Videos & Comments"
+  short_description: "Get Toutiao articles, videos, and comments as data"
+  default_prompt: "Use $toutiao-articles-and-videos to get Toutiao articles and videos for my keyword."

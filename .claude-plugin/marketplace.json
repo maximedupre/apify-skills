@@ -222,6 +222,14 @@
 			"description": "Rank TikTok Shop shops by sales or keyword"
 		},
 		{
+			"name": "toutiao-articles-and-videos",
+			"source": "./",
+			"skills": [
+				"./skills/toutiao-articles-and-videos"
+			],
+			"description": "Get Toutiao articles, videos, and comments as data"
+		},
+		{
 			"name": "trendyol-scraper",
 			"source": "./",
 			"skills": [
