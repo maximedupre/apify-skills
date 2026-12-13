@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok Lookalike Finder · Similar Creators"
+  short_description: "Find similar TikTok creators and compare their reach"
+  default_prompt: "Use $tiktok-lookalike-creator-finder to find creators similar to @nba and explain each match."

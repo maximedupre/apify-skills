@@ -230,6 +230,14 @@
 			"description": "Find TikTok LIVE rooms and daily creator rankings"
 		},
 		{
+			"name": "tiktok-lookalike-creator-finder",
+			"source": "./",
+			"skills": [
+				"./skills/tiktok-lookalike-creator-finder"
+			],
+			"description": "Find similar TikTok creators and compare their reach"
+		},
+		{
 			"name": "tiktok-shop-shops",
 			"source": "./",
 			"skills": [
