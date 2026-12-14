@@ -15,6 +15,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [cosme](skills/cosme/SKILL.md) | Get @cosme beauty reviews with rating, age, and skin type |
 | [douyin-creator-profiles](skills/douyin-creator-profiles/SKILL.md) | Collect public Douyin creator profiles and posts |
 | [facebook-page-video-downloader](skills/facebook-page-video-downloader/SKILL.md) | Export public Facebook Page videos, Reels, and links |
+| [forge-global](skills/forge-global/SKILL.md) | Pre-IPO company profiles, Forge Price, and IPO calendar data |
 | [github-scraper](skills/github-scraper/SKILL.md) | Get GitHub repos, trending, profiles, and contributor emails |
 | [google-drive-downloader](skills/google-drive-downloader/SKILL.md) | Preview or download public Google Drive folders |
 | [handshake-jobs-scraper](skills/handshake-jobs-scraper/SKILL.md) | Collect public Handshake jobs, pay, and employers |

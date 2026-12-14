@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forge Global Scraper"
+  short_description: "Pre-IPO company profiles, Forge Price, and IPO calendar data"
+  default_prompt: "Use $forge-global to get the funding rounds and Forge Price history of SpaceX."

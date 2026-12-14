@@ -78,6 +78,14 @@
 			"description": "Export public Facebook Page videos, Reels, and links"
 		},
 		{
+			"name": "forge-global",
+			"source": "./",
+			"skills": [
+				"./skills/forge-global"
+			],
+			"description": "Pre-IPO company profiles, Forge Price, and IPO calendar data"
+		},
+		{
 			"name": "github-scraper",
 			"source": "./",
 			"skills": [
