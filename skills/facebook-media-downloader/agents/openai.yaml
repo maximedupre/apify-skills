@@ -1,0 +1,4 @@
+interface:
+  display_name: "Facebook Media Downloader"
+  short_description: "Get direct download links for public Facebook media"
+  default_prompt: "Use $facebook-media-downloader to get a direct download link for this public Facebook video."
