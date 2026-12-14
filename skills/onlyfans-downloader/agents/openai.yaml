@@ -1,0 +1,4 @@
+interface:
+  display_name: "OnlyFans Downloader"
+  short_description: "Get public OnlyFans media links and post details"
+  default_prompt: "Use $onlyfans-downloader to get the latest public video links and post details from an OnlyFans creator profile."

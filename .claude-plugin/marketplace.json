@@ -190,6 +190,14 @@
 			"description": "Get Mumsnet Talk threads and posts by keyword, board, or link"
 		},
 		{
+			"name": "onlyfans-downloader",
+			"source": "./",
+			"skills": [
+				"./skills/onlyfans-downloader"
+			],
+			"description": "Get public OnlyFans media links and post details"
+		},
+		{
 			"name": "pinterest-video-downloader",
 			"source": "./",
 			"skills": [
