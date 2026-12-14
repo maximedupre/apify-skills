@@ -22,6 +22,14 @@
 			"description": "Expand seeds into Amazon autocomplete keywords"
 		},
 		{
+			"name": "baidu-tieba",
+			"source": "./",
+			"skills": [
+				"./skills/baidu-tieba"
+			],
+			"description": "Scrape Baidu Tieba threads, replies, and forum stats"
+		},
+		{
 			"name": "bilibili-video-downloader",
 			"source": "./",
 			"skills": [

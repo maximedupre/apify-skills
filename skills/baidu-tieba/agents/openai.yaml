@@ -1,0 +1,4 @@
+interface:
+  display_name: "Baidu Tieba Scraper - Threads & Replies"
+  short_description: "Scrape Baidu Tieba threads, replies, and forum stats"
+  default_prompt: "Use $baidu-tieba to get the latest threads and replies from a Baidu Tieba forum."
