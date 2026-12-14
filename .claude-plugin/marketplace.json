@@ -294,6 +294,14 @@
 			"description": "Collect public Untappd beers, breweries, and venues"
 		},
 		{
+			"name": "usps-tracking-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/usps-tracking-scraper"
+			],
+			"description": "Track many USPS packages: status, delivery date, scan history"
+		},
+		{
 			"name": "viewstats",
 			"source": "./",
 			"skills": [

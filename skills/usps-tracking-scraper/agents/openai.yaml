@@ -1,0 +1,4 @@
+interface:
+  display_name: "USPS Package Tracking Scraper"
+  short_description: "Track many USPS packages: status, delivery date, scan history"
+  default_prompt: "Use $usps-tracking-scraper to get the current status and scan history of my USPS tracking numbers."
