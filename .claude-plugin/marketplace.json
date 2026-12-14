@@ -286,6 +286,14 @@
 			"description": "Download Stripchat saved videos or record live streams as MP4"
 		},
 		{
+			"name": "tiktok-live-recorder",
+			"source": "./",
+			"skills": [
+				"./skills/tiktok-live-recorder"
+			],
+			"description": "Record public TikTok LIVE broadcasts as MP4 segments"
+		},
+		{
 			"name": "tiktok-live-search-scraper",
 			"source": "./",
 			"skills": [

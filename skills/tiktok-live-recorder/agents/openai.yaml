@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok Live Recorder & Downloader"
+  short_description: "Record public TikTok LIVE broadcasts as MP4 segments"
+  default_prompt: "Use $tiktok-live-recorder to record a public TikTok LIVE broadcast as MP4 segments with stream and creator data."
