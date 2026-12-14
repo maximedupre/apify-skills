@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cashify Scraper"
+  short_description: "Get Cashify refurbished prices and buyback quotes in India"
+  default_prompt: "Use $cashify to get Cashify buyback quotes for an Apple iPhone 13 in Mumbai."

@@ -46,6 +46,14 @@
 			"description": "Collect bio-link and TikTok profiles and contacts"
 		},
 		{
+			"name": "cashify",
+			"source": "./",
+			"skills": [
+				"./skills/cashify"
+			],
+			"description": "Get Cashify refurbished prices and buyback quotes in India"
+		},
+		{
 			"name": "cosme",
 			"source": "./",
 			"skills": [
