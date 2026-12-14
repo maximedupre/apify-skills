@@ -79,3 +79,4 @@ If polling or the dataset download stops on an HTTP error, replace `run_id=""` i
 
 - For a case-insensitive phrase match within specific VK pages or posts, use `targets` and `containsText`. The match checks each post's own text, so text inside an embedded original does not count.
 - Set a positive `maxItems` to bound the number of saved posts. Omitting it or setting it to zero leaves the run uncapped. Check the [pricing tab](https://apify.com/maximedupre/vk-posts-scraper/pricing?fpr=qn4m5w) for start, post, and comment charges.
+- A `media` item's `title` is the label as VK shows it, so a button title such as `Message community` can be in a different language from the post. Report it as given; do not treat it as post text or as a sign of the post's language.
