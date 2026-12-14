@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Maps Shared List Scraper"
+  short_description: "Export places from public Google Maps shared lists"
+  default_prompt: "Use $google-maps-shared-list-scraper to export every place from this public Google Maps shared list as structured rows."

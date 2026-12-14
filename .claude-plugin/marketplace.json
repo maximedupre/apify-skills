@@ -110,6 +110,14 @@
 			"description": "Preview or download public Google Drive folders"
 		},
 		{
+			"name": "google-maps-shared-list-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/google-maps-shared-list-scraper"
+			],
+			"description": "Export places from public Google Maps shared lists"
+		},
+		{
 			"name": "handshake-jobs-scraper",
 			"source": "./",
 			"skills": [

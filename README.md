@@ -19,6 +19,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [forge-global](skills/forge-global/SKILL.md) | Pre-IPO company profiles, Forge Price, and IPO calendar data |
 | [github-scraper](skills/github-scraper/SKILL.md) | Get GitHub repos, trending, profiles, and contributor emails |
 | [google-drive-downloader](skills/google-drive-downloader/SKILL.md) | Preview or download public Google Drive folders |
+| [google-maps-shared-list-scraper](skills/google-maps-shared-list-scraper/SKILL.md) | Export places from public Google Maps shared lists |
 | [handshake-jobs-scraper](skills/handshake-jobs-scraper/SKILL.md) | Collect public Handshake jobs, pay, and employers |
 | [har](skills/har/SKILL.md) | Find Texas homes and agents on HAR.com with prices and contacts |
 | [instagram-reels-search-scraper](skills/instagram-reels-search-scraper/SKILL.md) | Search public Instagram Reels by keyword or hashtag |
