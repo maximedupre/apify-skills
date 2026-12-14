@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stripchat Video Downloader"
+  short_description: "Download Stripchat saved videos or record live streams as MP4"
+  default_prompt: "Use $stripchat-video-downloader to download this public Stripchat video as an MP4 file."

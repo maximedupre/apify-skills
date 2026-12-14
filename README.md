@@ -37,6 +37,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [spotify-track-play-counts](skills/spotify-track-play-counts/SKILL.md) | Check Spotify track plays, album totals and chart changes |
 | [stocktwits-scraper](skills/stocktwits-scraper/SKILL.md) | Collect Stocktwits posts, trends, and ticker sentiment |
 | [storygraph](skills/storygraph/SKILL.md) | Scrape StoryGraph ratings, moods and warnings |
+| [stripchat-video-downloader](skills/stripchat-video-downloader/SKILL.md) | Download Stripchat saved videos or record live streams as MP4 |
 | [tiktok-live-search-scraper](skills/tiktok-live-search-scraper/SKILL.md) | Find TikTok LIVE rooms and daily creator rankings |
 | [tiktok-lookalike-creator-finder](skills/tiktok-lookalike-creator-finder/SKILL.md) | Find similar TikTok creators and compare their reach |
 | [tiktok-shop-shops](skills/tiktok-shop-shops/SKILL.md) | Rank TikTok Shop shops by sales or keyword |

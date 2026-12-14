@@ -254,6 +254,14 @@
 			"description": "Scrape StoryGraph ratings, moods and warnings"
 		},
 		{
+			"name": "stripchat-video-downloader",
+			"source": "./",
+			"skills": [
+				"./skills/stripchat-video-downloader"
+			],
+			"description": "Download Stripchat saved videos or record live streams as MP4"
+		},
+		{
 			"name": "tiktok-live-search-scraper",
 			"source": "./",
 			"skills": [
