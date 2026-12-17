@@ -222,6 +222,14 @@
 			"description": "Track Product Hunt launches and research products"
 		},
 		{
+			"name": "reddit-comments-search-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/reddit-comments-search-scraper"
+			],
+			"description": "Search public Reddit comments by keyword and subreddit"
+		},
+		{
 			"name": "reddit-scraper",
 			"source": "./",
 			"skills": [

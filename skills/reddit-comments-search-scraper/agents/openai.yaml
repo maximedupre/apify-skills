@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit Comments Search Scraper"
+  short_description: "Search public Reddit comments by keyword and subreddit"
+  default_prompt: "Use $reddit-comments-search-scraper to find recent Reddit comments that mention my brand."
