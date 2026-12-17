@@ -23,6 +23,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [google-maps-shared-list-scraper](skills/google-maps-shared-list-scraper/SKILL.md) | Export places from public Google Maps shared lists |
 | [handshake-jobs-scraper](skills/handshake-jobs-scraper/SKILL.md) | Collect public Handshake jobs, pay, and employers |
 | [har](skills/har/SKILL.md) | Find Texas homes and agents on HAR.com with prices and contacts |
+| [instagram-comments-export](skills/instagram-comments-export/SKILL.md) | Export Instagram post and Reel comments, replies, and counts |
 | [instagram-reels-search-scraper](skills/instagram-reels-search-scraper/SKILL.md) | Search public Instagram Reels by keyword or hashtag |
 | [instagram-user-search-scraper](skills/instagram-user-search-scraper/SKILL.md) | Find public Instagram accounts by keyword with contact data |
 | [jefferson-parish-assessor](skills/jefferson-parish-assessor/SKILL.md) | Look up Jefferson Parish property assessor records |

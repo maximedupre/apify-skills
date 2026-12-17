@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Comments Scraper"
+  short_description: "Export Instagram post and Reel comments, replies, and counts"
+  default_prompt: "Use $instagram-comments-export to export the comments of this Instagram post."
