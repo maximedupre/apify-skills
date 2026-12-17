@@ -406,6 +406,14 @@
 			"description": "Collect public VK posts and engagement"
 		},
 		{
+			"name": "website-emails-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/website-emails-scraper"
+			],
+			"description": "Find public contact emails and phones on websites"
+		},
+		{
 			"name": "whatsapp-group-links",
 			"source": "./",
 			"skills": [

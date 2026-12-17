@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website Email & Contact Scraper"
+  short_description: "Find public contact emails and phones on websites"
+  default_prompt: "Use $website-emails-scraper to find the public contact emails on these company websites."
