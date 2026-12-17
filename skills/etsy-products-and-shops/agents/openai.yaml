@@ -1,0 +1,4 @@
+interface:
+  display_name: "Etsy Scraper"
+  short_description: "Get Etsy listings, prices, shops, and buyer reviews"
+  default_prompt: "Use $etsy-products-and-shops to find the top Etsy listings for a product idea with prices, ratings, and shop stats."

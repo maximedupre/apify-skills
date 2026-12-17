@@ -70,6 +70,14 @@
 			"description": "Collect public Douyin creator profiles and posts"
 		},
 		{
+			"name": "etsy-products-and-shops",
+			"source": "./",
+			"skills": [
+				"./skills/etsy-products-and-shops"
+			],
+			"description": "Get Etsy listings, prices, shops, and buyer reviews"
+		},
+		{
 			"name": "facebook-media-downloader",
 			"source": "./",
 			"skills": [

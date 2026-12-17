@@ -14,6 +14,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [cashify](skills/cashify/SKILL.md) | Get Cashify refurbished prices and buyback quotes in India |
 | [cosme](skills/cosme/SKILL.md) | Get @cosme beauty reviews with rating, age, and skin type |
 | [douyin-creator-profiles](skills/douyin-creator-profiles/SKILL.md) | Collect public Douyin creator profiles and posts |
+| [etsy-products-and-shops](skills/etsy-products-and-shops/SKILL.md) | Get Etsy listings, prices, shops, and buyer reviews |
 | [facebook-media-downloader](skills/facebook-media-downloader/SKILL.md) | Get direct download links for public Facebook media |
 | [facebook-page-video-downloader](skills/facebook-page-video-downloader/SKILL.md) | Export public Facebook Page videos, Reels, and links |
 | [forge-global](skills/forge-global/SKILL.md) | Pre-IPO company profiles, Forge Price, and IPO calendar data |
