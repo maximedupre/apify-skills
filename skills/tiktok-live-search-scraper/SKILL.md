@@ -108,3 +108,4 @@ curl --silent --show-error --fail \
 - A successful run may save zero rows or finish only some searches. Report the outcome for each input when the run log gives enough detail.
 - Omit `minViewerCount` to keep rooms with missing viewer counts by default. Setting it to `0` keeps any known count but skips unknown counts under the default `includeRoomsWithoutViewerCount: auto`. Set `includeRoomsWithoutViewerCount` to `include` or `exclude` to decide explicitly.
 - A matching room can count toward more than one search's cap, but the dataset saves each room once.
+- To get a room's written intro, set `"includeRoomIntro": true` in any Live rooms input. Each intro added is a separate charge, and rooms without an intro have no `intro` field.
