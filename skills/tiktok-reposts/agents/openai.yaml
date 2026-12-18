@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok Reposts"
+  short_description: "Collect and analyze what public TikTok profiles repost"
+  default_prompt: "Use $tiktok-reposts to collect the latest reposts of a public TikTok profile and tell me which creators it shares most."

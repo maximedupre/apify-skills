@@ -334,6 +334,14 @@
 			"description": "Find similar TikTok creators and compare their reach"
 		},
 		{
+			"name": "tiktok-reposts",
+			"source": "./",
+			"skills": [
+				"./skills/tiktok-reposts"
+			],
+			"description": "Collect and analyze what public TikTok profiles repost"
+		},
+		{
 			"name": "tiktok-shop-shops",
 			"source": "./",
 			"skills": [
