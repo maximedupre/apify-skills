@@ -11,6 +11,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [baidu-tieba](skills/baidu-tieba/SKILL.md) | Scrape Baidu Tieba threads, replies, and forum stats |
 | [bilibili-video-downloader](skills/bilibili-video-downloader/SKILL.md) | Download Bilibili videos, audio and details |
 | [biolink](skills/biolink/SKILL.md) | Collect bio-link and TikTok profiles and contacts |
+| [blinkit-product-scraper](skills/blinkit-product-scraper/SKILL.md) | Compare Blinkit prices and stock by area |
 | [cashify](skills/cashify/SKILL.md) | Get Cashify refurbished prices and buyback quotes in India |
 | [cosme](skills/cosme/SKILL.md) | Get @cosme beauty reviews with rating, age, and skin type |
 | [douyin-creator-profiles](skills/douyin-creator-profiles/SKILL.md) | Collect public Douyin creator profiles and posts |

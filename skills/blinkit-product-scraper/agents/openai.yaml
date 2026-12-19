@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blinkit Product & Price Scraper Multi-City Stock & Delivery ETA"
+  short_description: "Compare Blinkit prices and stock by area"
+  default_prompt: "Use $blinkit-product-scraper to compare the Blinkit price and stock of a product in several Indian cities."

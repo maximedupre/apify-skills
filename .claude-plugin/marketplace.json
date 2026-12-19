@@ -46,6 +46,14 @@
 			"description": "Collect bio-link and TikTok profiles and contacts"
 		},
 		{
+			"name": "blinkit-product-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/blinkit-product-scraper"
+			],
+			"description": "Compare Blinkit prices and stock by area"
+		},
+		{
 			"name": "cashify",
 			"source": "./",
 			"skills": [
