@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shein Product Scraper - Prices, Sizes, Fit & Variants"
+  short_description: "Get SHEIN prices, stock, sizes, and fit data"
+  default_prompt: "Use $shein-products-scraper to find popular SHEIN summer dresses and compare their prices."

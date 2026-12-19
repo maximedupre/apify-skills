@@ -40,6 +40,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [reddit-comments-search-scraper](skills/reddit-comments-search-scraper/SKILL.md) | Search public Reddit comments by keyword and subreddit |
 | [reddit-scraper](skills/reddit-scraper/SKILL.md) | Scrape Reddit posts, comments, subreddits, users |
 | [rottentomatoes](skills/rottentomatoes/SKILL.md) | Get Rotten Tomatoes scores, details, and reviews |
+| [shein-products-scraper](skills/shein-products-scraper/SKILL.md) | Get SHEIN prices, stock, sizes, and fit data |
 | [snapchat-ads](skills/snapchat-ads/SKILL.md) | Scrape Snapchat ads, political ads, creator content |
 | [snapchat-video-downloader](skills/snapchat-video-downloader/SKILL.md) | Download public Snapchat Spotlight videos with metadata |
 | [spotify-downloader](skills/spotify-downloader/SKILL.md) | Get Spotify track data and MP3 links from URLs or searches |
