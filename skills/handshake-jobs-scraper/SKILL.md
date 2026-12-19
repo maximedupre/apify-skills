@@ -33,13 +33,13 @@ Choose one `discoveryMethod` per run. Use `search` for terms, `urls` for links o
 
 ## Search jobs by keyword, location, or role
 
-1. Put terms under `search`. Use `keywords` for alternative terms, `locations` for cities or regions and `roleCategories` for Handshake role names or slugs. Empty search lists trigger a software engineer search.
-2. Add job filters at the top level. Use `internshipsOnly` to search internship pages and `postingKind` to require an internship label. Use `includeRemote` to add remote listings and `workplace` to restrict results.
+1. Put terms under `search`. Use `keywords` for alternative terms, `locations` for cities or regions and `roleCategories` for Handshake role names or slugs. Terms in one list are alternatives, and a job must match every list you fill. Empty search lists trigger a software engineer search.
+2. Add job filters at the top level. Use `internshipsOnly` for internships and `workplace` to restrict results to one arrangement. Use `includeRemote` to add remote listings to a location or role search. It has no effect on a search with keywords alone.
    ```json
-   {"search":{"keywords":["marketing"]},"internshipsOnly":true,"postingKind":"internship","includeRemote":true,"workplace":"remote","postedWithinDays":30,"maxDiscoveryItems":100}
+   {"search":{"keywords":["marketing"]},"internshipsOnly":true,"workplace":"remote","postedWithinDays":30,"maxDiscoveryItems":100}
    ```
 3. Run the Actor. Present each match with `title`, `employer.name`, `locations[].label`, `workplace`, `postedAt` and `url` where available.
-4. If few jobs match, report the filters used. Keep any broader search results separate.
+4. If few jobs match, report the filters used. If the log says Handshake has no job page for a city and role, `includeCityListings` searches all roles in that city instead. Keep any broader search results separate.
 
 ## Compare published pay
 
@@ -67,7 +67,7 @@ Choose one `discoveryMethod` per run. Use `search` for terms, `urls` for links o
    ```
 2. For numeric IDs, use a separate input.
    ```json
-   {"discoveryMethod":"jobIds","jobIds":["11529531"],"maxDiscoveryItems":1}
+   {"discoveryMethod":"jobIds","jobIds":["12242487"],"maxDiscoveryItems":1}
    ```
 3. Run the Actor for each applicable input. Merge rows by `id` and report missing requested IDs separately.
 
@@ -83,6 +83,7 @@ Choose one `discoveryMethod` per run. Use `search` for terms, `urls` for links o
 ## Gotchas
 
 - Check warnings even on success. A read or save warning can mean partial results. Inspect the log with `curl -fsS "https://api.apify.com/v2/actor-runs/<runId>/log" -H "Authorization: Bearer $APIFY_TOKEN"`.
+- A run with unusable input, such as two filled input groups and no `discoveryMethod`, ends as `SUCCEEDED` with zero rows. Read `data.statusMessage` before reporting that no jobs match.
 - For a failed, aborted or timed-out run, mark saved rows as partial. Report the run ID, status, row count and relevant log lines if `statusMessage` is empty. A generic read error with zero rows leaves the number of matches unknown. Check the budget before retrying because another run can incur charges.
 - Filters such as `postedWithinDays` exclude jobs missing the required value. A public listing can expose fewer jobs than its displayed total.
 - Check optional fields before use. `compactDetails` drops HTML and the employer summary, `maxDescriptionLength` limits plain text and `omitEmptyValues` removes empty fields.
