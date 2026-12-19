@@ -62,7 +62,7 @@ curl --silent --show-error --fail \
    ```
 
 2. Follow [Run the Actor](#run-the-actor).
-3. Report the returned rooms with `keyword`, `creatorHandle`, `sourceUrl`, and `viewerCount` when available. If results are empty or incomplete, [fetch the run log](#read-the-run-log) and use [Keyword results](references/keyword-results.md) to interpret the warnings.
+3. Report the returned rooms with `keyword`, `creatorHandle`, `shareUrl`, and `viewerCount` when available. If results are empty or incomplete, [fetch the run log](#read-the-run-log) and use [Keyword results](references/keyword-results.md) to interpret the warnings.
 
 ## Browse active rooms in a category
 
@@ -73,7 +73,7 @@ curl --silent --show-error --fail \
    ```
 
 2. Follow [Run the Actor](#run-the-actor).
-3. Report matching rooms with `category`, `title`, `sourceUrl`, and available `viewerCount` values. For empty or incomplete results, [fetch the run log](#read-the-run-log) and report what it says about category coverage.
+3. Report matching rooms with `category`, `title`, `shareUrl`, and available `viewerCount` values. For empty or incomplete results, [fetch the run log](#read-the-run-log) and report what it says about category coverage.
 
 ## Check whether a known creator or room is live
 
@@ -90,7 +90,7 @@ curl --silent --show-error --fail \
    ```
 
 2. Follow [Run the Actor](#run-the-actor).
-3. For a returned room, give its `roomId`, `sourceUrl`, and any requested viewer or stream details. For an empty dataset, report that the run saved no rooms. Use the run status, [run log](#read-the-run-log), and viewer filters to explain what the lookup established. Report failed checks as incomplete. Viewer filters can exclude a room even after the Actor verifies that it is live.
+3. For a returned room, give its `roomId`, `shareUrl`, and any requested viewer or stream details. For an empty dataset, report that the run saved no rooms. Use the run status, [run log](#read-the-run-log), and viewer filters to explain what the lookup established. Report failed checks as incomplete. Viewer filters can exclude a room even after the Actor verifies that it is live.
 
 ## Compare creators in the daily LIVE ranking
 
