@@ -70,6 +70,14 @@
 			"description": "Get @cosme beauty reviews with rating, age, and skin type"
 		},
 		{
+			"name": "dewu-price",
+			"source": "./",
+			"skills": [
+				"./skills/dewu-price"
+			],
+			"description": "Check live Dewu prices, sizes, and buyer reviews"
+		},
+		{
 			"name": "douyin-creator-profiles",
 			"source": "./",
 			"skills": [

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dewu 得物 POIZON Scraper - Live Prices, Sizes, Reviews"
+  short_description: "Check live Dewu prices, sizes, and buyer reviews"
+  default_prompt: "Use $dewu-price to check the current Dewu price of style code DD1391-100 against its retail price."
