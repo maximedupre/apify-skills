@@ -158,6 +158,14 @@
 			"description": "Search public Instagram Reels by keyword or hashtag"
 		},
 		{
+			"name": "instagram-story-viewer",
+			"source": "./",
+			"skills": [
+				"./skills/instagram-story-viewer"
+			],
+			"description": "Collect public Instagram Stories and Highlights via Apify"
+		},
+		{
 			"name": "instagram-user-search-scraper",
 			"source": "./",
 			"skills": [

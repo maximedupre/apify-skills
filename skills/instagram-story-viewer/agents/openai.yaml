@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Story Scraper"
+  short_description: "Collect public Instagram Stories and Highlights via Apify"
+  default_prompt: "Use $instagram-story-viewer to collect active Stories or Highlight Stories from public Instagram accounts."
