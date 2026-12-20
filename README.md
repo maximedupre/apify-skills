@@ -19,6 +19,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [etsy-products-and-shops](skills/etsy-products-and-shops/SKILL.md) | Get Etsy listings, prices, shops, and buyer reviews |
 | [facebook-media-downloader](skills/facebook-media-downloader/SKILL.md) | Get direct download links for public Facebook media |
 | [facebook-page-video-downloader](skills/facebook-page-video-downloader/SKILL.md) | Export public Facebook Page videos, Reels, and links |
+| [flipkart-product-reviews](skills/flipkart-product-reviews/SKILL.md) | Get Flipkart product reviews, ratings, and photos |
 | [forge-global](skills/forge-global/SKILL.md) | Pre-IPO company profiles, Forge Price, and IPO calendar data |
 | [github-scraper](skills/github-scraper/SKILL.md) | Get GitHub repos, trending, profiles, and contributor emails |
 | [google-drive-downloader](skills/google-drive-downloader/SKILL.md) | Preview or download public Google Drive folders |

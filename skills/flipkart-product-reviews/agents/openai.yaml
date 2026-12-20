@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flipkart Product Reviews Scraper"
+  short_description: "Get Flipkart product reviews, ratings, and photos"
+  default_prompt: "Use $flipkart-product-reviews to get the most recent reviews of this Flipkart product."

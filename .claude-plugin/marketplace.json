@@ -110,6 +110,14 @@
 			"description": "Export public Facebook Page videos, Reels, and links"
 		},
 		{
+			"name": "flipkart-product-reviews",
+			"source": "./",
+			"skills": [
+				"./skills/flipkart-product-reviews"
+			],
+			"description": "Get Flipkart product reviews, ratings, and photos"
+		},
+		{
 			"name": "forge-global",
 			"source": "./",
 			"skills": [
