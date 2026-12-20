@@ -342,6 +342,14 @@
 			"description": "Download Stripchat saved videos or record live streams as MP4"
 		},
 		{
+			"name": "tiktok-email-finder",
+			"source": "./",
+			"skills": [
+				"./skills/tiktok-email-finder"
+			],
+			"description": "Find TikTok creators and their public contact emails"
+		},
+		{
 			"name": "tiktok-live-recorder",
 			"source": "./",
 			"skills": [

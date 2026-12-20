@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok Email Finder: Creator Emails"
+  short_description: "Find TikTok creators and their public contact emails"
+  default_prompt: "Use $tiktok-email-finder to find 25 vegan recipe creators on TikTok who publish an email."
