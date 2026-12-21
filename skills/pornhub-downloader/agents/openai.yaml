@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pornhub Downloader"
+  short_description: "Get public Pornhub video data and file download links"
+  default_prompt: "Use $pornhub-downloader to get the details and a download link for a public Pornhub video URL."

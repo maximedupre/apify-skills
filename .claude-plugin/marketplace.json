@@ -270,6 +270,14 @@
 			"description": "Find Pinterest videos and direct media links"
 		},
 		{
+			"name": "pornhub-downloader",
+			"source": "./",
+			"skills": [
+				"./skills/pornhub-downloader"
+			],
+			"description": "Get public Pornhub video data and file download links"
+		},
+		{
 			"name": "product-hunt-scraper",
 			"source": "./",
 			"skills": [

@@ -39,6 +39,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [mumsnet-scraper](skills/mumsnet-scraper/SKILL.md) | Get Mumsnet Talk threads and posts by keyword, board, or link |
 | [onlyfans-downloader](skills/onlyfans-downloader/SKILL.md) | Get public OnlyFans media links and post details |
 | [pinterest-video-downloader](skills/pinterest-video-downloader/SKILL.md) | Find Pinterest videos and direct media links |
+| [pornhub-downloader](skills/pornhub-downloader/SKILL.md) | Get public Pornhub video data and file download links |
 | [product-hunt-scraper](skills/product-hunt-scraper/SKILL.md) | Track Product Hunt launches and research products |
 | [reddit-comments-search-scraper](skills/reddit-comments-search-scraper/SKILL.md) | Search public Reddit comments by keyword and subreddit |
 | [reddit-scraper](skills/reddit-scraper/SKILL.md) | Scrape Reddit posts, comments, subreddits, users |
