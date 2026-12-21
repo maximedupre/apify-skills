@@ -110,6 +110,14 @@
 			"description": "Export public Facebook Page videos, Reels, and links"
 		},
 		{
+			"name": "fazwaz-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/fazwaz-scraper"
+			],
+			"description": "Scrape Thai property listings for sale or rent from FazWaz"
+		},
+		{
 			"name": "flipkart-product-reviews",
 			"source": "./",
 			"skills": [

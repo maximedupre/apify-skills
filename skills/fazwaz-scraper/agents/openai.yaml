@@ -1,0 +1,4 @@
+interface:
+  display_name: "FazWaz Scraper"
+  short_description: "Scrape Thai property listings for sale or rent from FazWaz"
+  default_prompt: "Use $fazwaz-scraper to collect public FazWaz property listings for sale or rent in Thailand."
