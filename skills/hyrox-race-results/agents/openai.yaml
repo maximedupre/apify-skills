@@ -1,0 +1,4 @@
+interface:
+  display_name: "HYROX Race Results Scraper"
+  short_description: "Collect official HYROX race results, rankings, and split times."
+  default_prompt: "Use $hyrox-race-results to collect published HYROX race results and split times for a selected season, event, and division."

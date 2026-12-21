@@ -166,6 +166,14 @@
 			"description": "Find Texas homes and agents on HAR.com with prices and contacts"
 		},
 		{
+			"name": "hyrox-race-results",
+			"source": "./",
+			"skills": [
+				"./skills/hyrox-race-results"
+			],
+			"description": "Collect official HYROX race results, rankings, and split times."
+		},
+		{
 			"name": "instagram-comments-export",
 			"source": "./",
 			"skills": [
