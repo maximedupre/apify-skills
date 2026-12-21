@@ -3,7 +3,7 @@ name: twitter-scraper
 description: "Collects public X posts, profiles, network members, and trends in an Apify dataset. Use when searching Twitter/X posts by topic or author, fetching known posts, posts that quote a post, conversations, or public source URLs, finding public accounts by name or handle, listing followers or retweeters, or comparing trending topics by region or city."
 ---
 
-# Twitter (X) Scraper
+# X Twitter Scraper
 
 Choose one workflow below and save its JSON input as `input.json`. Set `maxNbItemsToScrape` to the maximum number of rows needed across the run. Omitting it or using `0` collects available rows until the source or charge limit is reached. Use the live Pricing tab to estimate cost.
 
