@@ -406,6 +406,14 @@
 			"description": "Download Stripchat saved videos or record live streams as MP4"
 		},
 		{
+			"name": "substack-api",
+			"source": "./",
+			"skills": [
+				"./skills/substack-api"
+			],
+			"description": "Research Substack posts, newsletters, and comments"
+		},
+		{
 			"name": "tiktok-email-finder",
 			"source": "./",
 			"skills": [

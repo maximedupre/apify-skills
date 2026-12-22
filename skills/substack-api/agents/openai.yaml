@@ -1,0 +1,4 @@
+interface:
+  display_name: "Substack Scraper API: Posts, Comments & Newsletters"
+  short_description: "Research Substack posts, newsletters, and comments"
+  default_prompt: "Use $substack-api to find three public Substack posts about technology and summarize each with a link."
