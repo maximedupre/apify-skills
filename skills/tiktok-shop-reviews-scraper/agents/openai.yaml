@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok Shop Reviews Scraper"
+  short_description: "Collect TikTok Shop product reviews by product, keyword, or shop"
+  default_prompt: "Use $tiktok-shop-reviews-scraper to collect the latest TikTok Shop reviews for my product link."

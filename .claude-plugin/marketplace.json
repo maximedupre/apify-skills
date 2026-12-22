@@ -438,6 +438,14 @@
 			"description": "Collect and analyze what public TikTok profiles repost"
 		},
 		{
+			"name": "tiktok-shop-reviews-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/tiktok-shop-reviews-scraper"
+			],
+			"description": "Collect TikTok Shop product reviews by product, keyword, or shop"
+		},
+		{
 			"name": "tiktok-shop-shops",
 			"source": "./",
 			"skills": [
