@@ -534,6 +534,14 @@
 			"description": "Find and check public WhatsApp invite links"
 		},
 		{
+			"name": "whop-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/whop-scraper"
+			],
+			"description": "Compare Whop products, reviews, and campaign budgets"
+		},
+		{
 			"name": "yachtworld",
 			"source": "./",
 			"skills": [

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Whop Scraper: Products, Reviews & Content Rewards"
+  short_description: "Compare Whop products, reviews, and campaign budgets"
+  default_prompt: "Use $whop-scraper to find four trading products on Whop and compare their ratings and review counts."
