@@ -69,6 +69,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [trendyol-scraper](skills/trendyol-scraper/SKILL.md) | Collect Trendyol listings, prices, and reviews |
 | [twitter-lists](skills/twitter-lists/SKILL.md) | Scrape X lists: members, tweets, details |
 | [twitter-scraper](skills/twitter-scraper/SKILL.md) | Collect public X posts, profiles, networks, and trends |
+| [uneed-scraper](skills/uneed-scraper/SKILL.md) | Collect Uneed launches, products, makers, and emails |
 | [untappd-scraper](skills/untappd-scraper/SKILL.md) | Collect public Untappd beers, breweries, and venues |
 | [usps-tracking-scraper](skills/usps-tracking-scraper/SKILL.md) | Track many USPS packages: status, delivery date, scan history |
 | [viewstats](skills/viewstats/SKILL.md) | Get Viewstats YouTube channel analytics via Apify |

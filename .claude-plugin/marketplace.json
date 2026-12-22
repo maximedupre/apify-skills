@@ -510,6 +510,14 @@
 			"description": "Collect public X posts, profiles, networks, and trends"
 		},
 		{
+			"name": "uneed-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/uneed-scraper"
+			],
+			"description": "Collect Uneed launches, products, makers, and emails"
+		},
+		{
 			"name": "untappd-scraper",
 			"source": "./",
 			"skills": [

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Uneed Scraper"
+  short_description: "Collect Uneed launches, products, makers, and emails"
+  default_prompt: "Use $uneed-scraper to collect the products in the current Uneed launch and rank them by votes."
