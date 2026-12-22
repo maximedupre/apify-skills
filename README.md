@@ -33,6 +33,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [instagram-story-viewer](skills/instagram-story-viewer/SKILL.md) | Collect public Instagram Stories and Highlights via Apify |
 | [instagram-user-search-scraper](skills/instagram-user-search-scraper/SKILL.md) | Find public Instagram accounts by keyword with contact data |
 | [jefferson-parish-assessor](skills/jefferson-parish-assessor/SKILL.md) | Look up Jefferson Parish property assessor records |
+| [kalshi-profile](skills/kalshi-profile/SKILL.md) | Kalshi event posts and public trader profile data |
 | [kick-clips](skills/kick-clips/SKILL.md) | Find, rank, and transcribe public Kick clips |
 | [linkedin-company-scraper](skills/linkedin-company-scraper/SKILL.md) | Scrape public LinkedIn company pages in bulk |
 | [meta-branded-content](skills/meta-branded-content/SKILL.md) | Find paid partnerships on Instagram and Facebook |

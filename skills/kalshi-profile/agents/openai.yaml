@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kalshi Profile"
+  short_description: "Kalshi event posts and public trader profile data"
+  default_prompt: "Use $kalshi-profile to collect the public posts in a Kalshi event feed or the public data of a Kalshi trader."

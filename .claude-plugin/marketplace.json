@@ -222,6 +222,14 @@
 			"description": "Look up Jefferson Parish property assessor records"
 		},
 		{
+			"name": "kalshi-profile",
+			"source": "./",
+			"skills": [
+				"./skills/kalshi-profile"
+			],
+			"description": "Kalshi event posts and public trader profile data"
+		},
+		{
 			"name": "kick-clips",
 			"source": "./",
 			"skills": [
