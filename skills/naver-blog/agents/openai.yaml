@@ -1,0 +1,4 @@
+interface:
+  display_name: "Naver Blog Scraper"
+  short_description: "Collect Naver Blog posts, comments, and blogger profiles"
+  default_prompt: "Use $naver-blog to research what Korean bloggers on Naver Blog write about a topic and summarize the findings."

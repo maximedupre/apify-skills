@@ -286,6 +286,14 @@
 			"description": "Get Mumsnet Talk threads and posts by keyword, board, or link"
 		},
 		{
+			"name": "naver-blog",
+			"source": "./",
+			"skills": [
+				"./skills/naver-blog"
+			],
+			"description": "Collect Naver Blog posts, comments, and blogger profiles"
+		},
+		{
 			"name": "onlyfans-downloader",
 			"source": "./",
 			"skills": [
