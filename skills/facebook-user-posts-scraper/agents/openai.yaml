@@ -1,0 +1,4 @@
+interface:
+  display_name: "Facebook User Posts Scraper"
+  short_description: "Scrape public Facebook posts from profiles, Pages, and URLs"
+  default_prompt: "Use $facebook-user-posts-scraper to collect the latest 10 public posts from the NASA Facebook Page."

@@ -110,6 +110,14 @@
 			"description": "Export public Facebook Page videos, Reels, and links"
 		},
 		{
+			"name": "facebook-user-posts-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/facebook-user-posts-scraper"
+			],
+			"description": "Scrape public Facebook posts from profiles, Pages, and URLs"
+		},
+		{
 			"name": "fazwaz-scraper",
 			"source": "./",
 			"skills": [
