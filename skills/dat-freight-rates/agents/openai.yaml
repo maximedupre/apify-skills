@@ -1,0 +1,4 @@
+interface:
+  display_name: "DAT Freight Rates Scraper"
+  short_description: "DAT rates per mile, load-to-truck ratios, and diesel"
+  default_prompt: "Use $dat-freight-rates to get the latest DAT national spot and contract rates per mile for dry van, flatbed, and reefer."

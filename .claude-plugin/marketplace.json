@@ -78,6 +78,14 @@
 			"description": "Get @cosme beauty reviews with rating, age, and skin type"
 		},
 		{
+			"name": "dat-freight-rates",
+			"source": "./",
+			"skills": [
+				"./skills/dat-freight-rates"
+			],
+			"description": "DAT rates per mile, load-to-truck ratios, and diesel"
+		},
+		{
 			"name": "dewu-price",
 			"source": "./",
 			"skills": [
