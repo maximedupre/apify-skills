@@ -6,6 +6,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 
 | Skill | What it does |
 | --- | --- |
+| [99acres-india-real-estate](skills/99acres-india-real-estate/SKILL.md) | Compare Indian property listings and new projects |
 | [allegro-scraper](skills/allegro-scraper/SKILL.md) | Compare Allegro offers and collect seller data and reviews |
 | [amazon-keywords-discovery-tool](skills/amazon-keywords-discovery-tool/SKILL.md) | Expand seeds into Amazon autocomplete keywords |
 | [baidu-tieba](skills/baidu-tieba/SKILL.md) | Scrape Baidu Tieba threads, replies, and forum stats |

@@ -1,0 +1,4 @@
+interface:
+  display_name: "99acres India Scraper - Rent, Buy, PG & Commercial Property"
+  short_description: "Compare Indian property listings and new projects"
+  default_prompt: "Use $99acres-india-real-estate to shortlist two-bedroom rentals in Whitefield, Bangalore under ₹50,000 per month."
