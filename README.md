@@ -18,6 +18,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [cosme](skills/cosme/SKILL.md) | Get @cosme beauty reviews with rating, age, and skin type |
 | [dat-freight-rates](skills/dat-freight-rates/SKILL.md) | DAT rates per mile, load-to-truck ratios, and diesel |
 | [dewu-price](skills/dewu-price/SKILL.md) | Check live Dewu prices, sizes, and buyer reviews |
+| [dogtime](skills/dogtime/SKILL.md) | Compare dog breed traits or collect DogTime profiles |
 | [douyin-creator-profiles](skills/douyin-creator-profiles/SKILL.md) | Collect public Douyin creator profiles and posts |
 | [etsy-products-and-shops](skills/etsy-products-and-shops/SKILL.md) | Get Etsy listings, prices, shops, and buyer reviews |
 | [facebook-media-downloader](skills/facebook-media-downloader/SKILL.md) | Get direct download links for public Facebook media |

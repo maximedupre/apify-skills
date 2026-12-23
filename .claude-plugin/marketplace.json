@@ -102,6 +102,14 @@
 			"description": "Check live Dewu prices, sizes, and buyer reviews"
 		},
 		{
+			"name": "dogtime",
+			"source": "./",
+			"skills": [
+				"./skills/dogtime"
+			],
+			"description": "Compare dog breed traits or collect DogTime profiles"
+		},
+		{
 			"name": "douyin-creator-profiles",
 			"source": "./",
 			"skills": [

@@ -1,0 +1,4 @@
+interface:
+  display_name: "DogTime Dog Breed Profile Scraper"
+  short_description: "Compare dog breed traits or collect DogTime profiles"
+  default_prompt: "Use $dogtime to compare the weight, life span, and grooming needs of Golden Retrievers and Beagles."
