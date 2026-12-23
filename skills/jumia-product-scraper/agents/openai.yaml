@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jumia Product Scraper: Prices, SKUs & Sellers"
+  short_description: "Get Jumia prices, sellers, reviews, and price changes"
+  default_prompt: "Use $jumia-product-scraper to compare Jumia prices and sellers for a product in the country store I name."

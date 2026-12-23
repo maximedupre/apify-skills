@@ -254,6 +254,14 @@
 			"description": "Look up Jefferson Parish property assessor records"
 		},
 		{
+			"name": "jumia-product-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/jumia-product-scraper"
+			],
+			"description": "Get Jumia prices, sellers, reviews, and price changes"
+		},
+		{
 			"name": "kalshi-profile",
 			"source": "./",
 			"skills": [
