@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yelp Reputation Monitor"
+  short_description: "Track Yelp ratings, compare locations, and review feedback"
+  default_prompt: "Use $yelp-reputation-monitor to check my Yelp locations for rating changes and prioritize follow-up."

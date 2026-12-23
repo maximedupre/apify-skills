@@ -86,6 +86,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [whop-scraper](skills/whop-scraper/SKILL.md) | Compare Whop products, reviews, and campaign budgets |
 | [yachtworld](skills/yachtworld/SKILL.md) | Get YachtWorld boat listings, prices, specs, and brokers |
 | [yandex-eda](skills/yandex-eda/SKILL.md) | Get Yandex Eda menu items, prices, and restaurant data |
+| [yelp-reputation-monitor](skills/yelp-reputation-monitor/SKILL.md) | Track Yelp ratings, compare locations, and review feedback |
 | [youtube-4k-videos](skills/youtube-4k-videos/SKILL.md) | Save YouTube videos, audio, and subtitles |
 | [youtube-channel-search-scraper](skills/youtube-channel-search-scraper/SKILL.md) | Find YouTube channels and creators by keyword or seed channel |
 | [youtube-shorts-downloader](skills/youtube-shorts-downloader/SKILL.md) | Download YouTube Shorts video and audio files |

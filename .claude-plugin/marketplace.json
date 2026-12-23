@@ -646,6 +646,14 @@
 			"description": "Get Yandex Eda menu items, prices, and restaurant data"
 		},
 		{
+			"name": "yelp-reputation-monitor",
+			"source": "./",
+			"skills": [
+				"./skills/yelp-reputation-monitor"
+			],
+			"description": "Track Yelp ratings, compare locations, and review feedback"
+		},
+		{
 			"name": "youtube-4k-videos",
 			"source": "./",
 			"skills": [
