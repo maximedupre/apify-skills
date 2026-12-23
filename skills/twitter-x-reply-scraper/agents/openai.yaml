@@ -1,0 +1,4 @@
+interface:
+  display_name: "Twitter (X) Replies Scraper"
+  short_description: "Collect X replies under posts or posted by accounts"
+  default_prompt: "Use $twitter-x-reply-scraper to collect the public replies under an X post and summarize what people say."

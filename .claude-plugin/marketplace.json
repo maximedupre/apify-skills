@@ -550,6 +550,14 @@
 			"description": "Collect public X posts, profiles, networks, and trends"
 		},
 		{
+			"name": "twitter-x-reply-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/twitter-x-reply-scraper"
+			],
+			"description": "Collect X replies under posts or posted by accounts"
+		},
+		{
 			"name": "uneed-scraper",
 			"source": "./",
 			"skills": [
