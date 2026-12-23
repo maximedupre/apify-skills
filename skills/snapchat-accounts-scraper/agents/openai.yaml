@@ -1,0 +1,4 @@
+interface:
+  display_name: "Snapchat Profile Scraper"
+  short_description: "Find public Snapchat accounts and read their profiles"
+  default_prompt: "Use $snapchat-accounts-scraper to find public Snapchat accounts for a keyword and summarize their profiles."

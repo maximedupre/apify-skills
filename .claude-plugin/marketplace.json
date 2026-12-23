@@ -366,6 +366,14 @@
 			"description": "Get SHEIN prices, stock, sizes, and fit data"
 		},
 		{
+			"name": "snapchat-accounts-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/snapchat-accounts-scraper"
+			],
+			"description": "Find public Snapchat accounts and read their profiles"
+		},
+		{
 			"name": "snapchat-ads",
 			"source": "./",
 			"skills": [
