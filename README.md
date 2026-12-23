@@ -15,6 +15,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [blinkit-product-scraper](skills/blinkit-product-scraper/SKILL.md) | Compare Blinkit prices and stock by area |
 | [cashify](skills/cashify/SKILL.md) | Get Cashify refurbished prices and buyback quotes in India |
 | [company-domains](skills/company-domains/SKILL.md) | Find company domains and build company lead lists |
+| [comparis](skills/comparis/SKILL.md) | Swiss property, cars, and agencies from Comparis |
 | [cosme](skills/cosme/SKILL.md) | Get @cosme beauty reviews with rating, age, and skin type |
 | [dat-freight-rates](skills/dat-freight-rates/SKILL.md) | DAT rates per mile, load-to-truck ratios, and diesel |
 | [dewu-price](skills/dewu-price/SKILL.md) | Check live Dewu prices, sizes, and buyer reviews |

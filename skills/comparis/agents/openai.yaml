@@ -1,0 +1,4 @@
+interface:
+  display_name: "Comparis.ch Scraper: Swiss Real Estate & Cars (with Emails)"
+  short_description: "Swiss property, cars, and agencies from Comparis"
+  default_prompt: "Use $comparis to get Swiss property listings, car listings, or real estate agencies from Comparis."

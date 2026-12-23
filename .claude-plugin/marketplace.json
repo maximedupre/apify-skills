@@ -78,6 +78,14 @@
 			"description": "Find company domains and build company lead lists"
 		},
 		{
+			"name": "comparis",
+			"source": "./",
+			"skills": [
+				"./skills/comparis"
+			],
+			"description": "Swiss property, cars, and agencies from Comparis"
+		},
+		{
 			"name": "cosme",
 			"source": "./",
 			"skills": [
