@@ -43,6 +43,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [meta-branded-content](skills/meta-branded-content/SKILL.md) | Find paid partnerships on Instagram and Facebook |
 | [mumsnet-scraper](skills/mumsnet-scraper/SKILL.md) | Get Mumsnet Talk threads and posts by keyword, board, or link |
 | [naver-blog](skills/naver-blog/SKILL.md) | Collect Naver Blog posts, comments, and blogger profiles |
+| [naver-place-reviews](skills/naver-place-reviews/SKILL.md) | Collect Naver Place reviews, ratings, and blog posts |
 | [onlyfans-downloader](skills/onlyfans-downloader/SKILL.md) | Get public OnlyFans media links and post details |
 | [pinterest-video-downloader](skills/pinterest-video-downloader/SKILL.md) | Find Pinterest videos and direct media links |
 | [pornhub-downloader](skills/pornhub-downloader/SKILL.md) | Get public Pornhub video data and file download links |

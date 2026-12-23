@@ -302,6 +302,14 @@
 			"description": "Collect Naver Blog posts, comments, and blogger profiles"
 		},
 		{
+			"name": "naver-place-reviews",
+			"source": "./",
+			"skills": [
+				"./skills/naver-place-reviews"
+			],
+			"description": "Collect Naver Place reviews, ratings, and blog posts"
+		},
+		{
 			"name": "onlyfans-downloader",
 			"source": "./",
 			"skills": [

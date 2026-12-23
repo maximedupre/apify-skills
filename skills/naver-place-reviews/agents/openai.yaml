@@ -1,0 +1,4 @@
+interface:
+  display_name: "Naver Place Reviews"
+  short_description: "Collect Naver Place reviews, ratings, and blog posts"
+  default_prompt: "Use $naver-place-reviews to collect and summarize the visitor reviews of a Naver Place."
