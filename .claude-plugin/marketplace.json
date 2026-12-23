@@ -70,6 +70,14 @@
 			"description": "Get Cashify refurbished prices and buyback quotes in India"
 		},
 		{
+			"name": "company-domains",
+			"source": "./",
+			"skills": [
+				"./skills/company-domains"
+			],
+			"description": "Find company domains and build company lead lists"
+		},
+		{
 			"name": "cosme",
 			"source": "./",
 			"skills": [

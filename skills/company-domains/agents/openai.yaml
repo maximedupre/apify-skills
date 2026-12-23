@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website Leads Database: Emails & Phones"
+  short_description: "Find company domains and build company lead lists"
+  default_prompt: "Use $company-domains to find the website domains and business emails for my list of company names."
