@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Likes Scraper"
+  short_description: "Find who liked a post and compare post results"
+  default_prompt: "Use $scrape-instagram-likes to list the accounts that liked my Instagram post and show who they are."

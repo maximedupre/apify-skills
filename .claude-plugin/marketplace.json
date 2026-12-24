@@ -390,6 +390,14 @@
 			"description": "Get Rotten Tomatoes scores, details, and reviews"
 		},
 		{
+			"name": "scrape-instagram-likes",
+			"source": "./",
+			"skills": [
+				"./skills/scrape-instagram-likes"
+			],
+			"description": "Find who liked a post and compare post results"
+		},
+		{
 			"name": "shein-products-scraper",
 			"source": "./",
 			"skills": [
