@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cian Scraper ЦИАН Real Estate & Phones"
+  short_description: "Compare and export Cian real estate offers"
+  default_prompt: "Use $cian-real-estate to find and compare Cian offers for my property search."

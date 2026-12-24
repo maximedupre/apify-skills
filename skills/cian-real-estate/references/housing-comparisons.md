@@ -1,0 +1,7 @@
+# Housing comparisons
+
+- District, metro, and street filters match any supplied place within the selected city or region. When the brief requires several places together, search with one required place filter and check each other requirement against the returned fields. For example, search by district and verify the required station in `metroStations[].name`. For district and street checks, use `address.districts` and `address.street`. Keep confirmed matches in the shortlist, exclude rows that contradict a requirement, and report rows with missing or inconclusive evidence as unverified. If a capped sample yields no confirmed matches, report the sample size and the number of unverified rows.
+- A metro station filter matches by name. When the brief specifies a travel time or mode, find the named station in `metroStations` and check `travelTimeMinutes` and `travelMode` on the same entry. For a 10-minute walk, require a time of 10 minutes or less and a mode of `walk`. Report a row as unverified when the required time or mode is missing and the available data cannot establish a match.
+- Specify price bounds in rubles. For `longTermRent`, use monthly bounds. For `dailyRent`, use daily bounds. Specify area bounds in square meters.
+- For sale price per square meter, divide `price` by positive `totalArea` and compare rows in the same `currency`.
+- For rental comparisons, include `securityDeposit` and `agentFeePercent` when available. Group rents by deal type and currency so daily and monthly prices are compared on their stated basis.

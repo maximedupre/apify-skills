@@ -14,6 +14,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [biolink](skills/biolink/SKILL.md) | Collect bio-link and TikTok profiles and contacts |
 | [blinkit-product-scraper](skills/blinkit-product-scraper/SKILL.md) | Compare Blinkit prices and stock by area |
 | [cashify](skills/cashify/SKILL.md) | Get Cashify refurbished prices and buyback quotes in India |
+| [cian-real-estate](skills/cian-real-estate/SKILL.md) | Compare and export Cian real estate offers |
 | [company-domains](skills/company-domains/SKILL.md) | Find company domains and build company lead lists |
 | [comparis](skills/comparis/SKILL.md) | Swiss property, cars, and agencies from Comparis |
 | [cosme](skills/cosme/SKILL.md) | Get @cosme beauty reviews with rating, age, and skin type |

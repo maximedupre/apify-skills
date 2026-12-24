@@ -70,6 +70,14 @@
 			"description": "Get Cashify refurbished prices and buyback quotes in India"
 		},
 		{
+			"name": "cian-real-estate",
+			"source": "./",
+			"skills": [
+				"./skills/cian-real-estate"
+			],
+			"description": "Compare and export Cian real estate offers"
+		},
+		{
 			"name": "company-domains",
 			"source": "./",
 			"skills": [
