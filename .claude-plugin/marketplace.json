@@ -206,6 +206,14 @@
 			"description": "Export places from public Google Maps shared lists"
 		},
 		{
+			"name": "google-rank-tracking",
+			"source": "./",
+			"skills": [
+				"./skills/google-rank-tracking"
+			],
+			"description": "Check Google and Maps rankings for sites and businesses"
+		},
+		{
 			"name": "handshake-jobs-scraper",
 			"source": "./",
 			"skills": [

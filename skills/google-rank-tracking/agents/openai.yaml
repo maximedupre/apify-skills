@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Rank Tracking Results API"
+  short_description: "Check Google and Maps rankings for sites and businesses"
+  default_prompt: "Use $google-rank-tracking to check where my website ranks on Google for my keywords."
