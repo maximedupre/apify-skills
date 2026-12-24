@@ -246,6 +246,14 @@
 			"description": "Export Instagram post and Reel comments, replies, and counts"
 		},
 		{
+			"name": "instagram-location-posts",
+			"source": "./",
+			"skills": [
+				"./skills/instagram-location-posts"
+			],
+			"description": "Collect public Instagram posts tagged at places"
+		},
+		{
 			"name": "instagram-reels-search-scraper",
 			"source": "./",
 			"skills": [

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Location Posts Scraper"
+  short_description: "Collect public Instagram posts tagged at places"
+  default_prompt: "Use $instagram-location-posts to collect the public Instagram posts tagged at the places I choose."
