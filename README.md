@@ -24,6 +24,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [dewu-price](skills/dewu-price/SKILL.md) | Check live Dewu prices, sizes, and buyer reviews |
 | [dogtime](skills/dogtime/SKILL.md) | Compare dog breed traits or collect DogTime profiles |
 | [douyin-creator-profiles](skills/douyin-creator-profiles/SKILL.md) | Collect public Douyin creator profiles and posts |
+| [eksi-sozluk-scraper](skills/eksi-sozluk-scraper/SKILL.md) | Scrape Eksi Sozluk entries, topics, and author profiles. |
 | [etsy-products-and-shops](skills/etsy-products-and-shops/SKILL.md) | Get Etsy listings, prices, shops, and buyer reviews |
 | [facebook-media-downloader](skills/facebook-media-downloader/SKILL.md) | Get direct download links for public Facebook media |
 | [facebook-page-video-downloader](skills/facebook-page-video-downloader/SKILL.md) | Export public Facebook Page videos, Reels, and links |

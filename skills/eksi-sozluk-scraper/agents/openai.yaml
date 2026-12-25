@@ -1,0 +1,4 @@
+interface:
+  display_name: "Eksi Sozluk Scraper"
+  short_description: "Scrape Eksi Sozluk entries, topics, and author profiles."
+  default_prompt: "Use $eksi-sozluk-scraper to collect Eksi Sozluk entries, topics, or author profiles via the Apify API."

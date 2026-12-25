@@ -150,6 +150,14 @@
 			"description": "Collect public Douyin creator profiles and posts"
 		},
 		{
+			"name": "eksi-sozluk-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/eksi-sozluk-scraper"
+			],
+			"description": "Scrape Eksi Sozluk entries, topics, and author profiles."
+		},
+		{
 			"name": "etsy-products-and-shops",
 			"source": "./",
 			"skills": [
