@@ -206,6 +206,14 @@
 			"description": "Get Flipkart product reviews, ratings, and photos"
 		},
 		{
+			"name": "florida-license-lookup",
+			"source": "./",
+			"skills": [
+				"./skills/florida-license-lookup"
+			],
+			"description": "Verify Florida DBPR, DFS insurance, and FLOFR mortgage licenses"
+		},
+		{
 			"name": "forge-global",
 			"source": "./",
 			"skills": [

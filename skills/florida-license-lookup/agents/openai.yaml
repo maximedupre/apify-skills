@@ -1,0 +1,4 @@
+interface:
+  display_name: "Florida License Lookup & Verify"
+  short_description: "Verify Florida DBPR, DFS insurance, and FLOFR mortgage licenses"
+  default_prompt: "Use $florida-license-lookup to verify Florida DBPR, DFS insurance, or FLOFR mortgage licenses and return their status and official source URLs."

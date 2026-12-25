@@ -31,6 +31,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [facebook-user-posts-scraper](skills/facebook-user-posts-scraper/SKILL.md) | Scrape public Facebook posts from profiles, Pages, and URLs |
 | [fazwaz-scraper](skills/fazwaz-scraper/SKILL.md) | Scrape Thai property listings for sale or rent from FazWaz |
 | [flipkart-product-reviews](skills/flipkart-product-reviews/SKILL.md) | Get Flipkart product reviews, ratings, and photos |
+| [florida-license-lookup](skills/florida-license-lookup/SKILL.md) | Verify Florida DBPR, DFS insurance, and FLOFR mortgage licenses |
 | [forge-global](skills/forge-global/SKILL.md) | Pre-IPO company profiles, Forge Price, and IPO calendar data |
 | [github-scraper](skills/github-scraper/SKILL.md) | Get GitHub repos, trending, profiles, and contributor emails |
 | [google-drive-downloader](skills/google-drive-downloader/SKILL.md) | Preview or download public Google Drive folders |
