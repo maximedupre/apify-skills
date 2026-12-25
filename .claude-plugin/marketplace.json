@@ -294,6 +294,14 @@
 			"description": "Export Instagram post and Reel comments, replies, and counts"
 		},
 		{
+			"name": "instagram-engagement-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/instagram-engagement-scraper"
+			],
+			"description": "Scrape Instagram profiles, engagement, posts, Reels, comments"
+		},
+		{
 			"name": "instagram-location-posts",
 			"source": "./",
 			"skills": [

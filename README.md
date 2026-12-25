@@ -42,6 +42,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [har](skills/har/SKILL.md) | Find Texas homes and agents on HAR.com with prices and contacts |
 | [hyrox-race-results](skills/hyrox-race-results/SKILL.md) | Collect official HYROX race results, rankings, and split times. |
 | [instagram-comments-export](skills/instagram-comments-export/SKILL.md) | Export Instagram post and Reel comments, replies, and counts |
+| [instagram-engagement-scraper](skills/instagram-engagement-scraper/SKILL.md) | Scrape Instagram profiles, engagement, posts, Reels, comments |
 | [instagram-location-posts](skills/instagram-location-posts/SKILL.md) | Collect public Instagram posts tagged at places |
 | [instagram-reels-comments-scraper](skills/instagram-reels-comments-scraper/SKILL.md) | Scrape Instagram post and Reel comments or comment counts |
 | [instagram-reels-search-scraper](skills/instagram-reels-search-scraper/SKILL.md) | Search public Instagram Reels by keyword or hashtag |

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Engagement Scraper"
+  short_description: "Scrape Instagram profiles, engagement, posts, Reels, comments"
+  default_prompt: "Use $instagram-engagement-scraper to analyze public Instagram engagement, posts, Reels, comments, or likers."
