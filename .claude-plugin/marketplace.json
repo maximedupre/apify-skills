@@ -102,6 +102,14 @@
 			"description": "Get @cosme beauty reviews with rating, age, and skin type"
 		},
 		{
+			"name": "courtlistener",
+			"source": "./",
+			"skills": [
+				"./skills/courtlistener"
+			],
+			"description": "Search CourtListener opinions, federal dockets, and audio"
+		},
+		{
 			"name": "dat-freight-rates",
 			"source": "./",
 			"skills": [

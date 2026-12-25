@@ -1,0 +1,4 @@
+interface:
+  display_name: "CourtListener Scraper"
+  short_description: "Search CourtListener opinions, federal dockets, and audio"
+  default_prompt: "Use $courtlistener to search CourtListener court opinions, federal RECAP dockets, or oral arguments and return structured records."
