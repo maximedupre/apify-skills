@@ -18,6 +18,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [company-domains](skills/company-domains/SKILL.md) | Find company domains and build company lead lists |
 | [comparis](skills/comparis/SKILL.md) | Swiss property, cars, and agencies from Comparis |
 | [cosme](skills/cosme/SKILL.md) | Get @cosme beauty reviews with rating, age, and skin type |
+| [costco-data-scraper](skills/costco-data-scraper/SKILL.md) | Search Costco US/CA products, prices, promos, and stock |
 | [courtlistener](skills/courtlistener/SKILL.md) | Search CourtListener opinions, federal dockets, and audio |
 | [dat-freight-rates](skills/dat-freight-rates/SKILL.md) | DAT rates per mile, load-to-truck ratios, and diesel |
 | [dewu-price](skills/dewu-price/SKILL.md) | Check live Dewu prices, sizes, and buyer reviews |

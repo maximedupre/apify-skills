@@ -1,0 +1,4 @@
+interface:
+  display_name: "Costco Scraper: Product Search, Details & Price API"
+  short_description: "Search Costco US/CA products, prices, promos, and stock"
+  default_prompt: "Use $costco-data-scraper to search Costco products and retrieve current prices, promotions, stock status, and specifications."
