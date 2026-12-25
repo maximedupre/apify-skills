@@ -40,6 +40,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [hyrox-race-results](skills/hyrox-race-results/SKILL.md) | Collect official HYROX race results, rankings, and split times. |
 | [instagram-comments-export](skills/instagram-comments-export/SKILL.md) | Export Instagram post and Reel comments, replies, and counts |
 | [instagram-location-posts](skills/instagram-location-posts/SKILL.md) | Collect public Instagram posts tagged at places |
+| [instagram-reels-comments-scraper](skills/instagram-reels-comments-scraper/SKILL.md) | Scrape Instagram post and Reel comments or comment counts |
 | [instagram-reels-search-scraper](skills/instagram-reels-search-scraper/SKILL.md) | Search public Instagram Reels by keyword or hashtag |
 | [instagram-story-viewer](skills/instagram-story-viewer/SKILL.md) | Collect public Instagram Stories and Highlights via Apify |
 | [instagram-user-search-scraper](skills/instagram-user-search-scraper/SKILL.md) | Find public Instagram accounts by keyword with contact data |

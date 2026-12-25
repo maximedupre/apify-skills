@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Comments Scraper"
+  short_description: "Scrape Instagram post and Reel comments or comment counts"
+  default_prompt: "Use $instagram-reels-comments-scraper to collect public Instagram post or Reel comments and comment counts."

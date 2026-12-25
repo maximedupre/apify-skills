@@ -278,6 +278,14 @@
 			"description": "Collect public Instagram posts tagged at places"
 		},
 		{
+			"name": "instagram-reels-comments-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/instagram-reels-comments-scraper"
+			],
+			"description": "Scrape Instagram post and Reel comments or comment counts"
+		},
+		{
 			"name": "instagram-reels-search-scraper",
 			"source": "./",
 			"skills": [
