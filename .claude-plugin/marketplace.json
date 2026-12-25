@@ -54,6 +54,14 @@
 			"description": "Collect bio-link and TikTok profiles and contacts"
 		},
 		{
+			"name": "biospace-jobs",
+			"source": "./",
+			"skills": [
+				"./skills/biospace-jobs"
+			],
+			"description": "Search BioSpace biotech jobs or extract public job URLs."
+		},
+		{
 			"name": "blinkit-product-scraper",
 			"source": "./",
 			"skills": [

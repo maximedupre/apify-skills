@@ -1,0 +1,4 @@
+interface:
+  display_name: "BioSpace Jobs"
+  short_description: "Search BioSpace biotech jobs or extract public job URLs."
+  default_prompt: "Use $biospace-jobs to search recent biotech job listings on BioSpace and summarize the top roles."
