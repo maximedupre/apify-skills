@@ -318,6 +318,14 @@
 			"description": "Find, rank, and transcribe public Kick clips"
 		},
 		{
+			"name": "legal500",
+			"source": "./",
+			"skills": [
+				"./skills/legal500"
+			],
+			"description": "Collect Legal 500 ranked law-firm listings via Apify"
+		},
+		{
 			"name": "linkedin-company-scraper",
 			"source": "./",
 			"skills": [

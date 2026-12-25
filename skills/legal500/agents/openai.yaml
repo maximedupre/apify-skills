@@ -1,0 +1,4 @@
+interface:
+  display_name: "Legal 500 Scraper"
+  short_description: "Collect Legal 500 ranked law-firm listings via Apify"
+  default_prompt: "Use $legal500 to collect Legal 500 ranked law-firm listings for a jurisdiction or practice area."

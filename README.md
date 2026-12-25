@@ -45,6 +45,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [jumia-product-scraper](skills/jumia-product-scraper/SKILL.md) | Get Jumia prices, sellers, reviews, and price changes |
 | [kalshi-profile](skills/kalshi-profile/SKILL.md) | Kalshi event posts and public trader profile data |
 | [kick-clips](skills/kick-clips/SKILL.md) | Find, rank, and transcribe public Kick clips |
+| [legal500](skills/legal500/SKILL.md) | Collect Legal 500 ranked law-firm listings via Apify |
 | [linkedin-company-scraper](skills/linkedin-company-scraper/SKILL.md) | Scrape public LinkedIn company pages in bulk |
 | [meta-branded-content](skills/meta-branded-content/SKILL.md) | Find paid partnerships on Instagram and Facebook |
 | [mumsnet-scraper](skills/mumsnet-scraper/SKILL.md) | Get Mumsnet Talk threads and posts by keyword, board, or link |
