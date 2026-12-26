@@ -1,0 +1,4 @@
+interface:
+  display_name: "Groupon Scraper"
+  short_description: "Get Groupon deals, prices, merchants and reviews"
+  default_prompt: "Use $coupon-deals-scraper to find the best Groupon massage deals in Chicago and compare their discounts."

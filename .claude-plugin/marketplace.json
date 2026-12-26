@@ -118,6 +118,14 @@
 			"description": "Search Costco US/CA products, prices, promos, and stock"
 		},
 		{
+			"name": "coupon-deals-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/coupon-deals-scraper"
+			],
+			"description": "Get Groupon deals, prices, merchants and reviews"
+		},
+		{
 			"name": "courtlistener",
 			"source": "./",
 			"skills": [
