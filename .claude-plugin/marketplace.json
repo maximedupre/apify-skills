@@ -222,6 +222,14 @@
 			"description": "Get Flipkart product reviews, ratings, and photos"
 		},
 		{
+			"name": "flippa-listings-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/flippa-listings-scraper"
+			],
+			"description": "Collect Flippa listings and public financial details"
+		},
+		{
 			"name": "florida-license-lookup",
 			"source": "./",
 			"skills": [

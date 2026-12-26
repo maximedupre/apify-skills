@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flippa Business Listings Scraper"
+  short_description: "Collect Flippa listings and public financial details"
+  default_prompt: "Use $flippa-listings-scraper to collect public Flippa businesses matching my acquisition criteria."
