@@ -390,6 +390,14 @@
 			"description": "Scrape public LinkedIn company pages in bulk"
 		},
 		{
+			"name": "linkedin-events",
+			"source": "./",
+			"skills": [
+				"./skills/linkedin-events"
+			],
+			"description": "Find LinkedIn events and enrich event details"
+		},
+		{
 			"name": "meta-branded-content",
 			"source": "./",
 			"skills": [

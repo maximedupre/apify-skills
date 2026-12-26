@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn Events Scraper"
+  short_description: "Find LinkedIn events and enrich event details"
+  default_prompt: "Use $linkedin-events to find public LinkedIn events and return their dates, organizers, and event links."
