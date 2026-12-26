@@ -446,6 +446,14 @@
 			"description": "Collect Naver Place reviews, ratings, and blog posts"
 		},
 		{
+			"name": "offerup-marketplace",
+			"source": "./",
+			"skills": [
+				"./skills/offerup-marketplace"
+			],
+			"description": "Collect and compare public OfferUp marketplace listings"
+		},
+		{
 			"name": "onlyfans-downloader",
 			"source": "./",
 			"skills": [

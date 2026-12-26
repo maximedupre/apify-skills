@@ -1,0 +1,4 @@
+interface:
+  display_name: "OfferUp Scraper"
+  short_description: "Collect and compare public OfferUp marketplace listings"
+  default_prompt: "Use $offerup-marketplace to collect public OfferUp listings and compare their asking prices and available details."
