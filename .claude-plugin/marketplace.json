@@ -462,6 +462,14 @@
 			"description": "Get public OnlyFans media links and post details"
 		},
 		{
+			"name": "opensea",
+			"source": "./",
+			"skills": [
+				"./skills/opensea"
+			],
+			"description": "Compare NFT floor prices, sales, rarity and offers"
+		},
+		{
 			"name": "pinterest-video-downloader",
 			"source": "./",
 			"skills": [

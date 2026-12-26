@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenSea NFT Collection Scraper"
+  short_description: "Compare NFT floor prices, sales, rarity and offers"
+  default_prompt: "Use $opensea to compare the floor price, volume and owner count of the Pudgy Penguins and Claynosaurz collections."
