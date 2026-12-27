@@ -29,7 +29,7 @@ Requires the `APIFY_TOKEN` environment variable. All use cases share the run ste
    ```
 4. Done when the status is terminal and the dataset is fetched. On any other terminal status, or an empty dataset, follow Gotchas.
 
-Every input field: https://apify.com/maximedupre/untappd-scraper/input-schema?fpr=qn4m5w. Cost: https://apify.com/maximedupre/untappd-scraper/pricing?fpr=qn4m5w. Always set `maxRecords`; empty or `0` means every available row, which can be a long, costly run.
+See [input schema](https://apify.com/maximedupre/untappd-scraper/input-schema?fpr=qn4m5w) for every input field and [pricing](https://apify.com/maximedupre/untappd-scraper/pricing?fpr=qn4m5w) for cost. Always set `maxRecords`; empty or `0` means every available row, which can be a long, costly run.
 
 ## Use case 1: Beer ratings for named beers
 
@@ -45,7 +45,7 @@ For comparing ratings, ABV, IBU, and check-in totals of specific beers.
 For a brewery's full public beer list, such as competitor or portfolio research.
 
 1. Take the brewery link (`https://untappd.com/w/<slug>/<id>`) from the user, or find it with use case 3.
-2. Put the link in `targets`. All its public beers are saved, including beers no longer in production and homebrew. Filters do not apply to a brewery link, and the rows have no in-production flag, so say so if the user wants only current beers.
+2. Put the link in `targets`. All its public beers are saved, including beers no longer in production and homebrew. Input filters do not apply to a brewery link; if the user wants only current beers or no homebrew, filter the returned rows by `inProduction` and `isHomebrew` (each is left out when Untappd does not show it).
 3. Run with `{"resultType":"beers","targets":["https://untappd.com/w/sierra-nevada-brewing-co/1142"],"maxRecords":100}`.
 
 ## Use case 3: Find and profile breweries
@@ -78,4 +78,4 @@ For finding bars, taprooms, and bottle shops with address, contact details, hour
 - A search term with no public match saves no rows and the run still ends `SUCCEEDED`. An empty dataset after a `SUCCEEDED` run means no match found or filters too strict; the run log shows `No public Untappd beer matched "<term>"` for each missed term. Loosen filters, then retry with a broader term or a direct link before telling the user nothing exists.
 - A `FAILED` run with an Untappd access error means Untappd did not answer after retries (the Actor already rotates its connection on each retry). Start a new run later; do not change input to work around it.
 - `country` must match Untappd's spelling; a wrong name finds nothing. Venues use the local spelling (`Deutschland`, not `Germany`). There is no `United Kingdom`; use `England`, `Scotland`, `Wales`, or `Northern Ireland` for breweries.
-- Missing beer values are `null`; optional brewery and venue values are left out.
+- Missing core beer values are `null`; optional fields (including on brewery and venue rows) are left out when Untappd does not show them.
