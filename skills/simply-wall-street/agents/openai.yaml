@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simply Wall Street"
+  short_description: "Collect stock reports and community research data"
+  default_prompt: "Use $simply-wall-street to collect company reports and public investment research from Simply Wall St."

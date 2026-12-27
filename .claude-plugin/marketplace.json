@@ -550,6 +550,14 @@
 			"description": "Get SHEIN prices, stock, sizes, and fit data"
 		},
 		{
+			"name": "simply-wall-street",
+			"source": "./",
+			"skills": [
+				"./skills/simply-wall-street"
+			],
+			"description": "Collect stock reports and community research data"
+		},
+		{
 			"name": "snapchat-accounts-scraper",
 			"source": "./",
 			"skills": [

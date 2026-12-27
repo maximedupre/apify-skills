@@ -74,6 +74,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [rottentomatoes](skills/rottentomatoes/SKILL.md) | Get Rotten Tomatoes scores, details, and reviews |
 | [scrape-instagram-likes](skills/scrape-instagram-likes/SKILL.md) | Find who liked a post and compare post results |
 | [shein-products-scraper](skills/shein-products-scraper/SKILL.md) | Get SHEIN prices, stock, sizes, and fit data |
+| [simply-wall-street](skills/simply-wall-street/SKILL.md) | Collect stock reports and community research data |
 | [snapchat-accounts-scraper](skills/snapchat-accounts-scraper/SKILL.md) | Find public Snapchat accounts and read their profiles |
 | [snapchat-ads](skills/snapchat-ads/SKILL.md) | Scrape Snapchat ads, political ads, creator content |
 | [snapchat-video-downloader](skills/snapchat-video-downloader/SKILL.md) | Download public Snapchat Spotlight videos with metadata |
