@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wattpad Story Scraper"
+  short_description: "Scrape Wattpad stories, chapter text, authors, and emails."
+  default_prompt: "Use $wattpad to search public Wattpad stories, extract readable chapter text and comments, or fetch author profiles and creator emails."

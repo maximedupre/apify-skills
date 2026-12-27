@@ -101,6 +101,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [usps-tracking-scraper](skills/usps-tracking-scraper/SKILL.md) | Track many USPS packages: status, delivery date, scan history |
 | [viewstats](skills/viewstats/SKILL.md) | Get Viewstats YouTube channel analytics via Apify |
 | [vk-posts-scraper](skills/vk-posts-scraper/SKILL.md) | Collect public VK posts and engagement |
+| [wattpad](skills/wattpad/SKILL.md) | Scrape Wattpad stories, chapter text, authors, and emails. |
 | [website-emails-scraper](skills/website-emails-scraper/SKILL.md) | Find public contact emails and phones on websites |
 | [wechat-article-scraper](skills/wechat-article-scraper/SKILL.md) | Search and read public WeChat Official Account articles |
 | [whatsapp-group-links](skills/whatsapp-group-links/SKILL.md) | Find and check public WhatsApp invite links |

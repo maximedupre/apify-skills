@@ -766,6 +766,14 @@
 			"description": "Collect public VK posts and engagement"
 		},
 		{
+			"name": "wattpad",
+			"source": "./",
+			"skills": [
+				"./skills/wattpad"
+			],
+			"description": "Scrape Wattpad stories, chapter text, authors, and emails."
+		},
+		{
 			"name": "website-emails-scraper",
 			"source": "./",
 			"skills": [
