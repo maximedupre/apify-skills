@@ -102,6 +102,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [viewstats](skills/viewstats/SKILL.md) | Get Viewstats YouTube channel analytics via Apify |
 | [vk-posts-scraper](skills/vk-posts-scraper/SKILL.md) | Collect public VK posts and engagement |
 | [website-emails-scraper](skills/website-emails-scraper/SKILL.md) | Find public contact emails and phones on websites |
+| [wechat-article-scraper](skills/wechat-article-scraper/SKILL.md) | Search and read public WeChat Official Account articles |
 | [whatsapp-group-links](skills/whatsapp-group-links/SKILL.md) | Find and check public WhatsApp invite links |
 | [whop-scraper](skills/whop-scraper/SKILL.md) | Compare Whop products, reviews, and campaign budgets |
 | [yachtworld](skills/yachtworld/SKILL.md) | Get YachtWorld boat listings, prices, specs, and brokers |

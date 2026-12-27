@@ -774,6 +774,14 @@
 			"description": "Find public contact emails and phones on websites"
 		},
 		{
+			"name": "wechat-article-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/wechat-article-scraper"
+			],
+			"description": "Search and read public WeChat Official Account articles"
+		},
+		{
 			"name": "whatsapp-group-links",
 			"source": "./",
 			"skills": [

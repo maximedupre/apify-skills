@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeChat Article Scraper 公众号"
+  short_description: "Search and read public WeChat Official Account articles"
+  default_prompt: "Use $wechat-article-scraper to find recent public WeChat articles about my brand and summarize them."
