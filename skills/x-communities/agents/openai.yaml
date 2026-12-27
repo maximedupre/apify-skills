@@ -1,0 +1,4 @@
+interface:
+  display_name: "X (Twitter) Communities Scraper"
+  short_description: "Find X communities, their posts, members, and admins"
+  default_prompt: "Use $x-communities to find X communities about my subject and collect their recent posts and admins."

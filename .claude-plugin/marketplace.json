@@ -814,6 +814,14 @@
 			"description": "Compare Whop products, reviews, and campaign budgets"
 		},
 		{
+			"name": "x-communities",
+			"source": "./",
+			"skills": [
+				"./skills/x-communities"
+			],
+			"description": "Find X communities, their posts, members, and admins"
+		},
+		{
 			"name": "xing-companies-scraper",
 			"source": "./",
 			"skills": [
