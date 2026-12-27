@@ -84,6 +84,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [storygraph](skills/storygraph/SKILL.md) | Scrape StoryGraph ratings, moods and warnings |
 | [stripchat-video-downloader](skills/stripchat-video-downloader/SKILL.md) | Download Stripchat saved videos or record live streams as MP4 |
 | [substack-api](skills/substack-api/SKILL.md) | Research Substack posts, newsletters, and comments |
+| [tickpick-tickets](skills/tickpick-tickets/SKILL.md) | Get TickPick event prices, dates, and ticket listings |
 | [tiktok-ads-library](skills/tiktok-ads-library/SKILL.md) | Search TikTok Ads Library ads and ad counts via Apify |
 | [tiktok-email-finder](skills/tiktok-email-finder/SKILL.md) | Find TikTok creators and their public contact emails |
 | [tiktok-live-recorder](skills/tiktok-live-recorder/SKILL.md) | Record public TikTok LIVE broadcasts as MP4 segments |

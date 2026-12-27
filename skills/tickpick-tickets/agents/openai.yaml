@@ -1,0 +1,4 @@
+interface:
+  display_name: "TickPick Tickets Scraper"
+  short_description: "Get TickPick event prices, dates, and ticket listings"
+  default_prompt: "Use $tickpick-tickets to compare TickPick ticket prices for the events I care about."

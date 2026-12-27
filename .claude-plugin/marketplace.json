@@ -630,6 +630,14 @@
 			"description": "Research Substack posts, newsletters, and comments"
 		},
 		{
+			"name": "tickpick-tickets",
+			"source": "./",
+			"skills": [
+				"./skills/tickpick-tickets"
+			],
+			"description": "Get TickPick event prices, dates, and ticket listings"
+		},
+		{
 			"name": "tiktok-ads-library",
 			"source": "./",
 			"skills": [
