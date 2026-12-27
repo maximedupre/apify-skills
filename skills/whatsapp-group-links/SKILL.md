@@ -1,6 +1,6 @@
 ---
 name: whatsapp-group-links
-description: "Finds public WhatsApp group, Community, and Channel invite links and reads public invite details. Use when searching social posts for invites by topic, browsing a directory by category and country, checking existing WhatsApp invites, or extracting invite links from public web pages."
+description: "Finds public WhatsApp group, Community, and Channel invite links and reads public invite details. Use when searching social posts for invites by topic, browsing by category and country, checking existing WhatsApp invites, or extracting invite links from public web pages."
 ---
 
 # WhatsApp Link Search
@@ -42,16 +42,16 @@ Choose one workflow below and save its example as `input.json`, with the user's 
 2. Follow **Run the Actor**.
 3. Check the location in the original post because `region` is a search term and results can come from elsewhere. Return `inviteUrl`, the name from `preview.name` when present, and `source.pageUrl` so the user can check the original post. Use `discovery.topic` to show which requested topic first produced each saved link.
 
-## Build a directory shortlist by country and language
+## Build a shortlist by country and language
 
-1. Choose a directory category, country, and language. Use the full labels from the input schema. Choose `linkScope` to collect groups, Channels, or both.
+1. Choose a category, country, and language. Use the full labels from the input schema. Choose `linkScope` to collect groups, Channels, or both.
 
    ```json
    {"discoveryMethod":"category","category":"Business","categoryCountry":"India","categoryLanguage":"English","linkScope":"groups","maxResults":10}
    ```
 
 2. Follow **Run the Actor**.
-3. Return `inviteUrl` and available `groupDetails` such as name, category, country, and language. Treat those values as directory listings.
+3. Return `inviteUrl` and available `groupDetails` such as name, category, country, and language. Treat those values as published group details.
 
 ## Check a list of existing invites
 
