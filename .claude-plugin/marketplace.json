@@ -502,6 +502,14 @@
 			"description": "Search public Reddit comments by keyword and subreddit"
 		},
 		{
+			"name": "reddit-media-downloader",
+			"source": "./",
+			"skills": [
+				"./skills/reddit-media-downloader"
+			],
+			"description": "Download Reddit videos, images, GIFs and galleries"
+		},
+		{
 			"name": "reddit-scraper",
 			"source": "./",
 			"skills": [

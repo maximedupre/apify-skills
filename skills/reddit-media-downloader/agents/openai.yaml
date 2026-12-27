@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit Media Downloader"
+  short_description: "Download Reddit videos, images, GIFs and galleries"
+  default_prompt: "Use $reddit-media-downloader to download the media from these Reddit post URLs."

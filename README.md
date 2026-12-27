@@ -68,6 +68,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [pornhub-downloader](skills/pornhub-downloader/SKILL.md) | Get public Pornhub video data and file download links |
 | [product-hunt-scraper](skills/product-hunt-scraper/SKILL.md) | Track Product Hunt launches and research products |
 | [reddit-comments-search-scraper](skills/reddit-comments-search-scraper/SKILL.md) | Search public Reddit comments by keyword and subreddit |
+| [reddit-media-downloader](skills/reddit-media-downloader/SKILL.md) | Download Reddit videos, images, GIFs and galleries |
 | [reddit-scraper](skills/reddit-scraper/SKILL.md) | Scrape Reddit posts, comments, subreddits, users |
 | [rottentomatoes](skills/rottentomatoes/SKILL.md) | Get Rotten Tomatoes scores, details, and reviews |
 | [scrape-instagram-likes](skills/scrape-instagram-likes/SKILL.md) | Find who liked a post and compare post results |
