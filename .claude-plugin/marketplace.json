@@ -246,6 +246,14 @@
 			"description": "Pre-IPO company profiles, Forge Price, and IPO calendar data"
 		},
 		{
+			"name": "freelancer-profile-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/freelancer-profile-scraper"
+			],
+			"description": "Find public freelancer profiles across three marketplaces"
+		},
+		{
 			"name": "github-scraper",
 			"source": "./",
 			"skills": [

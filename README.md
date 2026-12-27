@@ -36,6 +36,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [flippa-listings-scraper](skills/flippa-listings-scraper/SKILL.md) | Collect Flippa listings and public financial details |
 | [florida-license-lookup](skills/florida-license-lookup/SKILL.md) | Verify Florida DBPR, DFS insurance, and FLOFR mortgage licenses |
 | [forge-global](skills/forge-global/SKILL.md) | Pre-IPO company profiles, Forge Price, and IPO calendar data |
+| [freelancer-profile-scraper](skills/freelancer-profile-scraper/SKILL.md) | Find public freelancer profiles across three marketplaces |
 | [github-scraper](skills/github-scraper/SKILL.md) | Get GitHub repos, trending, profiles, and contributor emails |
 | [google-drive-downloader](skills/google-drive-downloader/SKILL.md) | Preview or download public Google Drive folders |
 | [google-maps-shared-list-scraper](skills/google-maps-shared-list-scraper/SKILL.md) | Export places from public Google Maps shared lists |

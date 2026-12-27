@@ -1,0 +1,4 @@
+interface:
+  display_name: "Freelancer Profile Scraper"
+  short_description: "Find public freelancer profiles across three marketplaces"
+  default_prompt: "Use $freelancer-profile-scraper to collect a shortlist of public freelancer profiles for a hiring brief."
