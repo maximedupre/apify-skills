@@ -630,6 +630,14 @@
 			"description": "Research Substack posts, newsletters, and comments"
 		},
 		{
+			"name": "tiktok-ads-library",
+			"source": "./",
+			"skills": [
+				"./skills/tiktok-ads-library"
+			],
+			"description": "Search TikTok Ads Library ads and ad counts via Apify"
+		},
+		{
 			"name": "tiktok-email-finder",
 			"source": "./",
 			"skills": [

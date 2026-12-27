@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok Ads Library Scraper"
+  short_description: "Search TikTok Ads Library ads and ad counts via Apify"
+  default_prompt: "Use $tiktok-ads-library to find currently running TikTok ads in France for a competitor and summarize their creatives and reach."
