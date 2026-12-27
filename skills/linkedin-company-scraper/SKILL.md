@@ -1,11 +1,11 @@
 ---
 name: linkedin-company-scraper
-description: "Scrapes public LinkedIn company pages in bulk with the Apify Actor maximedupre~linkedin-company-scraper: website, industry, size, employee and follower counts, locations, phone numbers, employee statistics, jobs, and recent posts, with no LinkedIn login. Use when enriching a list of companies (LinkedIn URLs, slugs, or names) with LinkedIn data, or when finding LinkedIn companies by keyword with location, industry, and size filters for prospecting or market research."
+description: "Scrapes public LinkedIn company pages in bulk with the Apify Actor maximedupre~linkedin-company-scraper: website, industry, size, employee and follower counts, locations, phone numbers, employee statistics, jobs, and recent posts, with no LinkedIn login. Use when enriching a list of companies (LinkedIn URLs, slugs, names, or website domains) with LinkedIn data, or when finding LinkedIn companies by keyword with location, industry, and size filters for prospecting or market research."
 ---
 
-# Bulk LinkedIn Company Scraper
+# LinkedIn Company Scraper
 
-Runs the [Bulk LinkedIn Company Scraper](https://apify.com/maximedupre/linkedin-company-scraper?fpr=qn4m5w) on Apify through its REST API. It reads only public company pages. It does not return personal emails, full employee lists, or login-only data.
+Runs the [LinkedIn Company Scraper](https://apify.com/maximedupre/linkedin-company-scraper?fpr=qn4m5w) on Apify through its REST API. It returns company facts and public employee previews. It does not return personal emails or full employee lists.
 
 ## Run protocol
 
@@ -42,9 +42,8 @@ Every input field is described on the [input schema tab](https://apify.com/maxim
 
 Use this when you have companies and need their LinkedIn facts, such as website, size, industry, headquarters, and phone numbers.
 
-1. Make one `companyTargets` entry for each company. Set `type` to `url` for a LinkedIn company URL, `slug` for the part after `/company/`, or `name` for a plain company name. Prefer `url` or `slug`, because a name can match more than one company.
-2. Keep at most 1,000 entries in one run. Split longer lists into more runs.
-3. Run the [Run protocol](#run-protocol) with this input:
+1. Make one `companyTargets` entry for each company. Set `type` to `url` for a LinkedIn company URL, `slug` for the part after `/company/`, `name` for a plain company name, or `domain` for its website domain. Company URLs can use numeric IDs, regional or mobile hosts, page sections, or no URL scheme. Names and domains are skipped when the company match is unclear.
+2. Run the [Run protocol](#run-protocol) with this input:
    ```json
    {
      "discoveryMethod": "companies",
@@ -56,7 +55,7 @@ Use this when you have companies and need their LinkedIn facts, such as website,
      "maxItems": 0
    }
    ```
-4. Join each row back to your list with `matchedInput`. A target with no row was not available as a public company page; the run log names it.
+3. Join each row back to your list with `matchedInput`. If a target has no row, read its warning in the run log.
 
 ## Use case 2: Find companies by keyword for prospecting
 
@@ -64,7 +63,7 @@ Use this to build a lead list of companies, for example construction firms in Lo
 
 1. Get the exact filter values first. `location`, `industry`, and `companySize` match only the exact text from a LinkedIn About section, for example `London, England`, `Construction`, or `51-200 employees`. A near value, such as `London`, returns no companies. Leave a filter out when you are not sure.
 2. Set `maxItems` to cap the cost, because a broad query can match many companies.
-3. Choose `details`: `basic` returns only each company link, which is a cheap way to size a market; `full` reads each profile.
+3. Choose `details`: `basic` returns each validated company name and LinkedIn company URL; `full` reads each profile.
 4. Run the [Run protocol](#run-protocol) with this input:
    ```json
    {
