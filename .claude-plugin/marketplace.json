@@ -798,6 +798,14 @@
 			"description": "Compare Whop products, reviews, and campaign budgets"
 		},
 		{
+			"name": "xing-companies-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/xing-companies-scraper"
+			],
+			"description": "Scrape public Xing company profiles, contacts, and emails"
+		},
+		{
 			"name": "yachtworld",
 			"source": "./",
 			"skills": [

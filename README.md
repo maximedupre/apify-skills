@@ -105,6 +105,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [wechat-article-scraper](skills/wechat-article-scraper/SKILL.md) | Search and read public WeChat Official Account articles |
 | [whatsapp-group-links](skills/whatsapp-group-links/SKILL.md) | Find and check public WhatsApp invite links |
 | [whop-scraper](skills/whop-scraper/SKILL.md) | Compare Whop products, reviews, and campaign budgets |
+| [xing-companies-scraper](skills/xing-companies-scraper/SKILL.md) | Scrape public Xing company profiles, contacts, and emails |
 | [yachtworld](skills/yachtworld/SKILL.md) | Get YachtWorld boat listings, prices, specs, and brokers |
 | [yandex-eda](skills/yandex-eda/SKILL.md) | Get Yandex Eda menu items, prices, and restaurant data |
 | [yelp-reputation-monitor](skills/yelp-reputation-monitor/SKILL.md) | Track Yelp ratings, compare locations, and review feedback |

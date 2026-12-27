@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xing Companies Scraper"
+  short_description: "Scrape public Xing company profiles, contacts, and emails"
+  default_prompt: "Use $xing-companies-scraper to scrape public Xing company profiles from URLs, slugs, or company names."
