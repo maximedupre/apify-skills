@@ -14,6 +14,7 @@ Read this when you need a row field that SKILL.md does not name. Fields that a r
 | `profileVerified` | all | `true` when OnlyFans marks the creator as verified, or `null`. |
 | `postId` | all | The post's source ID. Can be `null` on a `media` row. |
 | `postUrl` | all | The post's OnlyFans URL. Can be `null` on a `media` row. |
+| `postPosition` | all | The post’s position in the selected order for this target, starting at 1. Media from the same post share the position. Omitted for a direct post target. |
 | `postText` | all | The post text in the chosen `textFormat`, or `null`. Often `null` on a `lockedPost` row. |
 | `publishedAt` | all | The post's date-time, or `null`. |
 | `likesCount` | all | The post's like count, or `null`. |
@@ -28,7 +29,7 @@ Read this when you need a row field that SKILL.md does not name. Fields that a r
 | `thumbnailUrlExpiresAt` | `media` | When `thumbnailUrl` expires. Left out when it has no expiry. |
 | `durationSeconds` | `media` | Media length in seconds, or `null`. |
 | `width`, `height` | `media` | Media size in pixels, or `null`. |
-| `mediaVariants` | `media` | Other versions of the same media: `url`, `height`, and `urlExpiresAt`. `[]` when there are none. |
+| `mediaVariants` | `media` | Distinct additional versions of the same media, excluding the main media URL and thumbnail URL: `url`, `height`, and `urlExpiresAt`. `[]` when there are none. |
 | `lockedMedia` | `lockedPost` | Locked media in the post: `mediaType` (`photo`, `video`, `audio`, or `unknown`) and `count`. `[]` when OnlyFans does not show them. |
 
 Example `lockedPost` row (shortened):

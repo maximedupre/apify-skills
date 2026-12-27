@@ -73,7 +73,7 @@ Use this when the user wants a creator's videos or photos.
 {
   "targets": ["https://onlyfans.com/oftv/videos"],
   "downloadMode": "videos",
-  "sortOrder": "latest",
+  "sortOrder": "publish_date_desc",
   "maxMediaPerTarget": 5
 }
 ```
@@ -83,7 +83,7 @@ Use this when the user wants a creator's videos or photos.
 Use this to monitor many creators in one run, such as a daily check of the newest posts.
 
 1. Put up to 100 usernames in `targets`, one per entry.
-2. Set `sortOrder` to `latest` and `maxMediaPerTarget` to N. The limit counts every saved row per target, so each creator gives at most N rows.
+2. Set `sortOrder` to `publish_date_desc` and `maxMediaPerTarget` to N. Latest-first runs include pinned posts first, so a small limit can be filled by older pinned posts. The limit counts every saved row per target, so each creator gives at most N rows.
 3. Set `includeLockedPosts` to `true` when some creators are subscription-only. Without it, those creators give no rows.
 4. Run the [run protocol](#run-protocol). Group rows by `profileUsername`.
 
@@ -91,7 +91,7 @@ Use this to monitor many creators in one run, such as a daily check of the newes
 {
   "targets": ["oftv", "lifeover40"],
   "downloadMode": "media",
-  "sortOrder": "latest",
+  "sortOrder": "publish_date_desc",
   "includeLockedPosts": true,
   "maxMediaPerTarget": 10
 }
@@ -112,7 +112,7 @@ Use this when the user wants the post list, dates, and like counts of a paid pro
 {
   "targets": ["lifeover40"],
   "downloadMode": "media",
-  "sortOrder": "latest",
+  "sortOrder": "publish_date_desc",
   "includeLockedPosts": true,
   "maxMediaPerTarget": 20
 }
@@ -123,8 +123,8 @@ Use this when the user wants the post list, dates, and like counts of a paid pro
 ### 4. Get the media or text of one post
 
 1. Put the post URL (such as `https://onlyfans.com/442261506/lifeover40`) in `targets`.
-2. Set `downloadMode` to `media`.
-3. Run the [run protocol](#run-protocol). A post with media gives `media` rows. A post with only text gives one `textPost` row.
+2. Set `downloadMode` to `media`. Choose `textFormat`: `plain` (the default) removes HTML tags and collapses whitespace; `markdown` keeps links, emphasis, and line breaks; `html` preserves the source HTML. Plain text and Markdown decode HTML entities once: `&hellip;` becomes `…`, while a literal encoded `&amp;hellip;` becomes `&hellip;`.
+3. Run the [run protocol](#run-protocol). A post with media gives `media` rows. A post with only text gives one `textPost` row. Return `postText` along with the post and media links.
 
 ```json
 {
@@ -136,15 +136,15 @@ Use this when the user wants the post list, dates, and like counts of a paid pro
 
 ### 5. Find top posts by likes or in a date range
 
-1. Set `sortOrder` to `mostLiked` (or `leastLiked`, `highestTips`, `lowestTips`, `oldest`).
-2. For a date range, set `dateFrom` and `dateTo` as `YYYY-MM-DD`. Use a date or like order with a range, because a tips order with a range saves no rows.
+1. Put each creator profile or media-section URL in `targets`. Set `sortOrder` to `favorites_count_desc` for most liked posts. Other choices are `publish_date_desc` (latest), `publish_date_asc` (oldest), `favorites_count_asc` (least liked), `tips_summ_desc` (highest tips), `tips_summ_asc` (lowest tips), `reactions_count_desc` (most reactions), or `reactions_count_asc` (fewest reactions).
+2. For a date range, set `dateFrom` and `dateTo` as `YYYY-MM-DD`; both bounds are inclusive in UTC. Use a date, like, or reaction order with a range, because a tips order with either date bound is rejected.
 3. Run the [run protocol](#run-protocol). Sort the rows by `likesCount` again if you combine many targets.
 
 ```json
 {
   "targets": ["oftv"],
   "downloadMode": "media",
-  "sortOrder": "mostLiked",
+  "sortOrder": "favorites_count_desc",
   "dateFrom": "2025-01-01",
   "dateTo": "2025-12-31",
   "maxMediaPerTarget": 10
