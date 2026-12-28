@@ -302,6 +302,14 @@
 			"description": "Find Texas homes and agents on HAR.com with prices and contacts"
 		},
 		{
+			"name": "hubspot-marketplace-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/hubspot-marketplace-scraper"
+			],
+			"description": "Collect HubSpot apps and solutions partner profiles"
+		},
+		{
 			"name": "hyrox-race-results",
 			"source": "./",
 			"skills": [

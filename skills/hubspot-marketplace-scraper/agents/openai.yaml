@@ -1,0 +1,4 @@
+interface:
+  display_name: "HubSpot Marketplace Scraper"
+  short_description: "Collect HubSpot apps and solutions partner profiles"
+  default_prompt: "Use $hubspot-marketplace-scraper to collect public HubSpot listings and compare candidates for my requirements."

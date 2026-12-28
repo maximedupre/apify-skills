@@ -43,6 +43,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [google-rank-tracking](skills/google-rank-tracking/SKILL.md) | Check Google and Maps rankings for sites and businesses |
 | [handshake-jobs-scraper](skills/handshake-jobs-scraper/SKILL.md) | Collect public Handshake jobs, pay, and employers |
 | [har](skills/har/SKILL.md) | Find Texas homes and agents on HAR.com with prices and contacts |
+| [hubspot-marketplace-scraper](skills/hubspot-marketplace-scraper/SKILL.md) | Collect HubSpot apps and solutions partner profiles |
 | [hyrox-race-results](skills/hyrox-race-results/SKILL.md) | Collect official HYROX race results, rankings, and split times. |
 | [instagram-comments-export](skills/instagram-comments-export/SKILL.md) | Export Instagram post and Reel comments, replies, and counts |
 | [instagram-engagement-scraper](skills/instagram-engagement-scraper/SKILL.md) | Scrape Instagram profiles, engagement, posts, Reels, comments |
