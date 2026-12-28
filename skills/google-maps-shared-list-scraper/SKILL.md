@@ -1,6 +1,6 @@
 ---
 name: google-maps-shared-list-scraper
-description: "Exports every place from public Google Maps shared lists, single place links, or place IDs to structured rows with address, rating, phone, website, hours, and list context, with optional website emails, reviews, photos, and service options. Use when a user shares a maps.app.goo.gl or google.com/maps list link, wants a saved list as CSV or JSON, builds a lead list from a curated list, or needs details for specific Google Maps places."
+description: "Exports every place from public Google Maps shared lists, single place links, or place IDs to structured rows with address, rating, phone, website, hours, and list context, with optional website emails, social links, company contacts, VAT IDs, reviews, photos, and busy times. Use when a user shares a maps.app.goo.gl or google.com/maps list link, wants a saved list as CSV or JSON, builds a lead list or finds business contacts from a curated list, compares listed places by reviews or opening hours, or needs details for specific Google Maps places."
 ---
 
 # Google Maps Shared List Scraper
@@ -29,7 +29,7 @@ Every use case below uses these three steps. The `APIFY_TOKEN` environment varia
    curl -sS "https://api.apify.com/v2/actor-runs/<runId>" -H "Authorization: Bearer $APIFY_TOKEN"
    ```
 
-   A list of 200 places takes about 15 minutes. There is no time limit on polling.
+   Large lists and add-ons take longer. Keep polling until the status is terminal; a `RUNNING` run is still working.
 
 3. Fetch the rows:
 
@@ -40,7 +40,7 @@ Every use case below uses these three steps. The `APIFY_TOKEN` environment varia
 
    Use `format=csv` for a spreadsheet. Fetch the rows also after `FAILED` or `TIMED-OUT`: rows saved before the stop stay in the dataset.
 
-All input fields and their limits are on the [input schema tab](https://apify.com/maximedupre/google-maps-shared-list-scraper/input-schema?fpr=qn4m5w). For examples in other languages, see the [API tab](https://apify.com/maximedupre/google-maps-shared-list-scraper/api?fpr=qn4m5w).
+In every `max...PerPlace` limit, `0` means all. All input fields and their limits are on the [input schema tab](https://apify.com/maximedupre/google-maps-shared-list-scraper/input-schema?fpr=qn4m5w). For examples in other languages, see the [API tab](https://apify.com/maximedupre/google-maps-shared-list-scraper/api?fpr=qn4m5w).
 
 ## Use case 1: Export a shared list
 
@@ -56,7 +56,7 @@ The user has one or more list links and wants the places as a table.
    }
    ```
 
-4. Check that the row count matches `listPlaceCount` on the rows. A smaller count is normal when filters are set, or when a place was already saved from an earlier list in the same run: each place is saved once, with the context of its first list.
+4. Check that the row count matches `listPlaceCount` on the rows. A smaller count is normal when filters or limits are set, when the list holds map pins that are not places, or when a place was already saved from an earlier list in the same run: each place is saved once, with the context of its first list.
 5. Give the user the rows. `sourceListName`, `sourceIndex` (position in the list), `note`, and `savedAt` keep the list context.
 
 Read [references/place-fields.md](references/place-fields.md) before you reshape, join, or deduplicate rows, or when the user asks about CIDs, overnight hours, or odd values.
@@ -65,28 +65,33 @@ Read [references/place-fields.md](references/place-fields.md) before you reshape
 
 The user wants contactable businesses from a list, for example for outreach.
 
-1. Add filters that match the request: `requireWebsite`, `requirePhone`, `minRating` (1 to 5), `minReviewCount`, `categories` (Google Maps category names, matched in the run language), `country` (a two-letter code such as `DE`), and `excludePermanentlyClosed`.
-2. Turn on `includeWebsiteEmails` to read each place's own website for public emails. `maxEmailsPerPlace` limits emails per place; `0` means all.
+1. Add filters that match the request: `websitePresence` (`withWebsite`, `withoutWebsite`, or `any`), `requirePhone`, `minRating` (1 to 5), `minReviewCount`, `categories` (Google Maps category names, matched in the run language), `country` (a two-letter code such as `DE`), and `excludePermanentlyClosed`.
+2. Turn on the contact data the user needs:
+   - `includeWebsiteEmails`: public emails from each place's own website (`maxEmailsPerPlace`, default 3).
+   - `includeSocialLinks`: social profile and community links from Google Maps and the website (`maxSocialLinksPerPlace`, default 10).
+
+   For named people at the company, email deliverability checks, social follower counts, or VAT and registration numbers, read [references/add-ons.md](references/add-ons.md).
 3. Run the [run protocol](#run-protocol) with:
 
    ```json
    {
      "listUrls": ["https://maps.app.goo.gl/RokrZ6ZxUJTnt5hu8"],
-     "requireWebsite": true,
+     "websitePresence": "withWebsite",
      "minRating": 4,
      "excludePermanentlyClosed": true,
      "includeWebsiteEmails": true,
-     "maxEmailsPerPlace": 3
+     "maxEmailsPerPlace": 3,
+     "includeSocialLinks": true
    }
    ```
 
-4. Use `name`, `phone`, `website`, `emails`, `socialLinks`, `city`, and `countryCode` for the lead table. Places with no public email have no `emails` field.
+4. Use `name`, `phone`, `website`, `emails`, `socialLinks`, `city`, and `countryCode` for the lead table.
 
-## Use case 3: Add reviews, photos, or service options
+## Use case 3: Compare or describe places
 
 The user wants to compare or describe the places, not just list them.
 
-1. Turn on only the add-ons the user needs: `includeReviews` (`maxReviewsPerPlace`, default 5), `includePhotos` (`maxPhotosPerPlace`, default 10), `includeServiceOptions` (`maxServiceOptionsPerPlace`, default 10). `0` means all. Low review and photo limits keep the cost down; see [Cost](#cost).
+1. Turn on only the add-ons the user needs: `includeReviews` (`maxReviewsPerPlace`, default 5), `includePhotos` (`maxPhotosPerPlace`, default 10), `includeServiceOptions` (`maxServiceOptionsPerPlace`, default 10). Low review and photo limits keep the cost down; see [Cost](#cost). For busy times, questions, customer updates, related places, amenities, payment or dining options, and other place facts, read [references/add-ons.md](references/add-ons.md).
 2. Set `language` (for example `de`) when categories and hours must be in another language. English is the default.
 3. Run the [run protocol](#run-protocol) with:
 
@@ -120,11 +125,11 @@ The user has Google Maps place links or `ChIJ...` place IDs, not a list. A bare 
 
 ## Cost
 
-The Actor charges per saved place, plus per add-on item: emails and service options per place where at least one is found, reviews and photos per item. Current prices are on the [pricing tab](https://apify.com/maximedupre/google-maps-shared-list-scraper/pricing?fpr=qn4m5w). To cap the spend of one run, add `?maxTotalChargeUsd=2` to the start URL in step 1 of the run protocol.
+The Actor charges a small fee for each run start and for each saved place. Add-ons cost extra, charged per saved item or once per place where something is found. Current prices are on the [pricing tab](https://apify.com/maximedupre/google-maps-shared-list-scraper/pricing?fpr=qn4m5w). To cap the spend of one run, add `?maxTotalChargeUsd=2` to the start URL in step 1 of the run protocol. When the cap leaves no room for an add-on, rows lack that add-on's data.
 
 ## Gotchas
 
-- A run can end `FAILED` with 0 rows and the log line "Google Maps was temporarily unavailable for all submitted lists". Nothing is charged for it. Start the same input again a few minutes later.
+- A run can end `FAILED` with 0 rows and the log line "Google Maps was temporarily unavailable for all submitted sources". Start the same input again a few minutes later.
+- A `SUCCEEDED` run can still miss rows or details. Check the log (`GET https://api.apify.com/v2/logs/<runId>` with the same header) for lines that start with `⚠️` and tell the user what is missing.
 - Private or login-protected lists give no rows. Ask the user to make the list public or to share a new link.
-- `cid` is often negative because it is stored as a signed number. Keep it as a string; [references/place-fields.md](references/place-fields.md) explains how to convert it.
 - Fields that Google does not show for a place are absent from that row, not `null`. Check for a missing key before you read a value.
