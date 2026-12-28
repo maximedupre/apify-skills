@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bark Scraper: Company Reviews by Category & City"
+  short_description: "Collect Bark providers, ratings, and public reviews"
+  default_prompt: "Use $bark-scraper to collect public Bark providers and available reviews for a service category and city."

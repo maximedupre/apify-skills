@@ -38,6 +38,14 @@
 			"description": "Scrape Baidu Tieba threads, replies, and forum stats"
 		},
 		{
+			"name": "bark-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/bark-scraper"
+			],
+			"description": "Collect Bark providers, ratings, and public reviews"
+		},
+		{
 			"name": "bilibili-video-downloader",
 			"source": "./",
 			"skills": [
