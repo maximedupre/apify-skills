@@ -1,0 +1,4 @@
+interface:
+  display_name: "SpotHero Parking Scraper - Rates & Availability"
+  short_description: "Compare SpotHero parking prices and availability"
+  default_prompt: "Use $spothero-parking to find the cheapest parking near my destination for my dates and times."

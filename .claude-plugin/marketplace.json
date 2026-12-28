@@ -590,6 +590,14 @@
 			"description": "Download public Snapchat Spotlight videos with metadata"
 		},
 		{
+			"name": "spothero-parking",
+			"source": "./",
+			"skills": [
+				"./skills/spothero-parking"
+			],
+			"description": "Compare SpotHero parking prices and availability"
+		},
+		{
 			"name": "spotify-downloader",
 			"source": "./",
 			"skills": [
