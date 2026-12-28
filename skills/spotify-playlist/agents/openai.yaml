@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spotify Playlist Scraper - Tracks"
+  short_description: "Export Spotify playlists, tracks, and entry changes"
+  default_prompt: "Use $spotify-playlist to export public Spotify playlist metadata and ordered tracks for analysis."

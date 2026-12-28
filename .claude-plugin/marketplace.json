@@ -598,6 +598,14 @@
 			"description": "Get Spotify track data and MP3 links from URLs or searches"
 		},
 		{
+			"name": "spotify-playlist",
+			"source": "./",
+			"skills": [
+				"./skills/spotify-playlist"
+			],
+			"description": "Export Spotify playlists, tracks, and entry changes"
+		},
+		{
 			"name": "spotify-track-play-counts",
 			"source": "./",
 			"skills": [
