@@ -1,0 +1,4 @@
+interface:
+  display_name: "Whatnot Scraper"
+  short_description: "Get Whatnot listings, live shows, and seller data"
+  default_prompt: "Use $whatnot to compare asking prices for Pokemon card listings on Whatnot."

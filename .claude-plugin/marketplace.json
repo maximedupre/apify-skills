@@ -814,6 +814,14 @@
 			"description": "Search and read public WeChat Official Account articles"
 		},
 		{
+			"name": "whatnot",
+			"source": "./",
+			"skills": [
+				"./skills/whatnot"
+			],
+			"description": "Get Whatnot listings, live shows, and seller data"
+		},
+		{
 			"name": "whatsapp-group-links",
 			"source": "./",
 			"skills": [

@@ -107,6 +107,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [webpage-text-extractor](skills/webpage-text-extractor/SKILL.md) | Extract clean text or Markdown from public webpages |
 | [website-emails-scraper](skills/website-emails-scraper/SKILL.md) | Find public contact emails and phones on websites |
 | [wechat-article-scraper](skills/wechat-article-scraper/SKILL.md) | Search and read public WeChat Official Account articles |
+| [whatnot](skills/whatnot/SKILL.md) | Get Whatnot listings, live shows, and seller data |
 | [whatsapp-group-links](skills/whatsapp-group-links/SKILL.md) | Find and check public WhatsApp invite links |
 | [whop-scraper](skills/whop-scraper/SKILL.md) | Compare Whop products, reviews, and campaign budgets |
 | [x-communities](skills/x-communities/SKILL.md) | Find X communities, their posts, members, and admins |
