@@ -1,0 +1,4 @@
+interface:
+  display_name: "WorthPoint Scraper: Antiques & Collectibles Catalog"
+  short_description: "Research sold antiques and collectibles on WorthPoint"
+  default_prompt: "Use $worthpoint to find recently sold WorthPoint items that match my antique or collectible."

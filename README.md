@@ -114,6 +114,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [whatnot](skills/whatnot/SKILL.md) | Get Whatnot listings, live shows, and seller data |
 | [whatsapp-group-links](skills/whatsapp-group-links/SKILL.md) | Find and check public WhatsApp invite links |
 | [whop-scraper](skills/whop-scraper/SKILL.md) | Compare Whop products, reviews, and campaign budgets |
+| [worthpoint](skills/worthpoint/SKILL.md) | Research sold antiques and collectibles on WorthPoint |
 | [x-communities](skills/x-communities/SKILL.md) | Find X communities, their posts, members, and admins |
 | [xing-companies-scraper](skills/xing-companies-scraper/SKILL.md) | Scrape public Xing company profiles, contacts, and emails |
 | [yachtworld](skills/yachtworld/SKILL.md) | Get YachtWorld boat listings, prices, specs, and brokers |

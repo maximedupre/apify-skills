@@ -870,6 +870,14 @@
 			"description": "Compare Whop products, reviews, and campaign budgets"
 		},
 		{
+			"name": "worthpoint",
+			"source": "./",
+			"skills": [
+				"./skills/worthpoint"
+			],
+			"description": "Research sold antiques and collectibles on WorthPoint"
+		},
+		{
 			"name": "x-communities",
 			"source": "./",
 			"skills": [
