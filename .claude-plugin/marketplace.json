@@ -691,7 +691,7 @@
 			"skills": [
 				"./skills/tiktok-live-recorder"
 			],
-			"description": "Record public TikTok LIVE broadcasts as MP4 segments"
+			"description": "Record TikTok LIVEs as MP4 parts or discover active broadcasts"
 		},
 		{
 			"name": "tiktok-live-search-scraper",
