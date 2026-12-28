@@ -1,0 +1,4 @@
+interface:
+  display_name: "Webpage Text Extractor"
+  short_description: "Extract clean text or Markdown from public webpages"
+  default_prompt: "Use $webpage-text-extractor to extract the text of these public webpages and check each result against its page."

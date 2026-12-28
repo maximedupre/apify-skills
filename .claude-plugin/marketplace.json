@@ -790,6 +790,14 @@
 			"description": "Scrape Wattpad stories, chapter text, authors, and emails."
 		},
 		{
+			"name": "webpage-text-extractor",
+			"source": "./",
+			"skills": [
+				"./skills/webpage-text-extractor"
+			],
+			"description": "Extract clean text or Markdown from public webpages"
+		},
+		{
 			"name": "website-emails-scraper",
 			"source": "./",
 			"skills": [
