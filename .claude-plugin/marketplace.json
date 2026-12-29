@@ -214,6 +214,14 @@
 			"description": "Scrape public Facebook posts from profiles, Pages, and URLs"
 		},
 		{
+			"name": "farmacias-del-ahorro",
+			"source": "./",
+			"skills": [
+				"./skills/farmacias-del-ahorro"
+			],
+			"description": "Collect Mexico pharmacy product prices and details"
+		},
+		{
 			"name": "fazwaz-scraper",
 			"source": "./",
 			"skills": [

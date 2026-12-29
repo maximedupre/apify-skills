@@ -1,0 +1,4 @@
+interface:
+  display_name: "Farmacias del Ahorro Scraper"
+  short_description: "Collect Mexico pharmacy product prices and details"
+  default_prompt: "Use $farmacias-del-ahorro to collect a price snapshot for the requested products."
