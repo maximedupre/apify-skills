@@ -1,0 +1,4 @@
+interface:
+  display_name: "SocialBlade Scraper - Stats"
+  short_description: "Creator stats, rankings, growth, and YouTube earnings"
+  default_prompt: "Use $socialblade to compare Social Blade stats and growth for the creators I name, with estimated earnings for YouTube channels."

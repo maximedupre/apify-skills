@@ -598,6 +598,14 @@
 			"description": "Download public Snapchat Spotlight videos with metadata"
 		},
 		{
+			"name": "socialblade",
+			"source": "./",
+			"skills": [
+				"./skills/socialblade"
+			],
+			"description": "Creator stats, rankings, growth, and YouTube earnings"
+		},
+		{
 			"name": "spothero-parking",
 			"source": "./",
 			"skills": [

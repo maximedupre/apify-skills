@@ -80,6 +80,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [snapchat-accounts-scraper](skills/snapchat-accounts-scraper/SKILL.md) | Find public Snapchat accounts and read their profiles |
 | [snapchat-ads](skills/snapchat-ads/SKILL.md) | Scrape Snapchat ads, political ads, creator content |
 | [snapchat-video-downloader](skills/snapchat-video-downloader/SKILL.md) | Download public Snapchat Spotlight videos with metadata |
+| [socialblade](skills/socialblade/SKILL.md) | Creator stats, rankings, growth, and YouTube earnings |
 | [spothero-parking](skills/spothero-parking/SKILL.md) | Compare SpotHero parking prices and availability |
 | [spotify-downloader](skills/spotify-downloader/SKILL.md) | Get Spotify track data and MP3 links from URLs or searches |
 | [spotify-playlist](skills/spotify-playlist/SKILL.md) | Export Spotify playlists, tracks, and entry changes |
