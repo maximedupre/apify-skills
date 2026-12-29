@@ -590,6 +590,14 @@
 			"description": "Scrape Snapchat ads, political ads, creator content"
 		},
 		{
+			"name": "snapchat-followers-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/snapchat-followers-scraper"
+			],
+			"description": "Collect public Snapchat counts and profile details"
+		},
+		{
 			"name": "snapchat-video-downloader",
 			"source": "./",
 			"skills": [

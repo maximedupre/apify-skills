@@ -1,0 +1,4 @@
+interface:
+  display_name: "Snapchat Followers Scraper"
+  short_description: "Collect public Snapchat counts and profile details"
+  default_prompt: "Use $snapchat-followers-scraper to collect public Snapchat profile data for the supplied usernames or profile URLs."
