@@ -182,6 +182,14 @@
 			"description": "Scrape Eksi Sozluk entries, topics, and author profiles."
 		},
 		{
+			"name": "erothots-media-downloader",
+			"source": "./",
+			"skills": [
+				"./skills/erothots-media-downloader"
+			],
+			"description": "Resolve EroThots video URLs or IDs into direct MP4 links."
+		},
+		{
 			"name": "etsy-products-and-shops",
 			"source": "./",
 			"skills": [

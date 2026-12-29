@@ -1,0 +1,4 @@
+interface:
+  display_name: "EroThots Media Downloader"
+  short_description: "Resolve EroThots video URLs or IDs into direct MP4 links."
+  default_prompt: "Use $erothots-media-downloader to resolve these EroThots video URLs into direct MP4 download links and metadata."
