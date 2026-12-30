@@ -4,7 +4,8 @@
 Keeps one entry per commenter username, drops the post owner, and draws
 winners with a seeded random generator so the draw can be repeated.
 Prints JSON on stdout: {"entrants": int, "seed": int, "winners": [...]}.
-Exit codes: 0 success, 1 bad input, 2 fewer entrants than winners.
+Exit codes: 0 success, 1 bad input data or nonpositive winner count,
+2 invalid command arguments or fewer entrants than winners.
 """
 import argparse
 import json
@@ -27,6 +28,10 @@ def main() -> int:
             raise ValueError("items file must hold a JSON array")
     except (OSError, ValueError) as error:
         print(f"error: {error}", file=sys.stderr)
+        return 1
+
+    if args.winners < 1:
+        print("error: --winners must be at least 1", file=sys.stderr)
         return 1
 
     entrants = {}
