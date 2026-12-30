@@ -150,6 +150,14 @@
 			"description": "Search CourtListener opinions, federal dockets, and audio"
 		},
 		{
+			"name": "crypto-twitter-tracker",
+			"source": "./",
+			"skills": [
+				"./skills/crypto-twitter-tracker"
+			],
+			"description": "Track crypto posts, follows, and accounts on X"
+		},
+		{
 			"name": "dat-freight-rates",
 			"source": "./",
 			"skills": [

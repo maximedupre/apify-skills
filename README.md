@@ -24,6 +24,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [costco-data-scraper](skills/costco-data-scraper/SKILL.md) | Search Costco US/CA products, prices, promos, and stock |
 | [coupon-deals-scraper](skills/coupon-deals-scraper/SKILL.md) | Get Groupon deals, prices, merchants and reviews |
 | [courtlistener](skills/courtlistener/SKILL.md) | Search CourtListener opinions, federal dockets, and audio |
+| [crypto-twitter-tracker](skills/crypto-twitter-tracker/SKILL.md) | Track crypto posts, follows, and accounts on X |
 | [dat-freight-rates](skills/dat-freight-rates/SKILL.md) | DAT rates per mile, load-to-truck ratios, and diesel |
 | [dewu-price](skills/dewu-price/SKILL.md) | Check live Dewu prices, sizes, and buyer reviews |
 | [dogtime](skills/dogtime/SKILL.md) | Compare dog breed traits or collect DogTime profiles |

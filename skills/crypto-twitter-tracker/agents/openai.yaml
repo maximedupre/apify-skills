@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crypto Twitter Tracker"
+  short_description: "Track crypto posts, follows, and accounts on X"
+  default_prompt: "Use $crypto-twitter-tracker to show me what people on X said about $SOL in the last 24 hours."
