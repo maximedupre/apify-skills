@@ -1,0 +1,4 @@
+interface:
+  display_name: "The Zebra Scraper | Insurance Rates | Market Data"
+  short_description: "Get The Zebra insurance rates and page content"
+  default_prompt: "Use $the-zebra-car-insurance to compare the car insurance rates that The Zebra publishes for each company."

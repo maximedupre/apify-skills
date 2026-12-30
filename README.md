@@ -95,6 +95,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [stripchat-video-downloader](skills/stripchat-video-downloader/SKILL.md) | Download Stripchat saved videos or record live streams as MP4 |
 | [substack-api](skills/substack-api/SKILL.md) | Research Substack posts, newsletters, and comments |
 | [telegram-media-downloader](skills/telegram-media-downloader/SKILL.md) | Collect public Telegram media links and post details |
+| [the-zebra-car-insurance](skills/the-zebra-car-insurance/SKILL.md) | Get The Zebra insurance rates and page content |
 | [tickpick-tickets](skills/tickpick-tickets/SKILL.md) | Get TickPick event prices, dates, and ticket listings |
 | [tiktok-ads-library](skills/tiktok-ads-library/SKILL.md) | Search TikTok Ads Library ads and ad counts via Apify |
 | [tiktok-creative-center-scraper](skills/tiktok-creative-center-scraper/SKILL.md) | Collect TikTok Creative Center Top Ads, hashtags, and videos |

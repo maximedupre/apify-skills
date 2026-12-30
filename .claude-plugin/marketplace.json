@@ -718,6 +718,14 @@
 			"description": "Collect public Telegram media links and post details"
 		},
 		{
+			"name": "the-zebra-car-insurance",
+			"source": "./",
+			"skills": [
+				"./skills/the-zebra-car-insurance"
+			],
+			"description": "Get The Zebra insurance rates and page content"
+		},
+		{
 			"name": "tickpick-tickets",
 			"source": "./",
 			"skills": [
