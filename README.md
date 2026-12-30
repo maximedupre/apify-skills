@@ -63,6 +63,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [kalshi-profile](skills/kalshi-profile/SKILL.md) | Kalshi event posts and public trader profile data |
 | [kick-clips](skills/kick-clips/SKILL.md) | Find, rank, and transcribe public Kick clips |
 | [legal500](skills/legal500/SKILL.md) | Collect Legal 500 ranked law-firm listings via Apify |
+| [liga-pokemon](skills/liga-pokemon/SKILL.md) | Pokémon card prices and listings from LigaPokemon in Brazil |
 | [linkedin-company-scraper](skills/linkedin-company-scraper/SKILL.md) | Scrape public LinkedIn company pages in bulk |
 | [linkedin-events](skills/linkedin-events/SKILL.md) | Find LinkedIn events and enrich event details |
 | [meta-branded-content](skills/meta-branded-content/SKILL.md) | Find paid partnerships on Instagram and Facebook |

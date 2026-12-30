@@ -462,6 +462,14 @@
 			"description": "Collect Legal 500 ranked law-firm listings via Apify"
 		},
 		{
+			"name": "liga-pokemon",
+			"source": "./",
+			"skills": [
+				"./skills/liga-pokemon"
+			],
+			"description": "Pokémon card prices and listings from LigaPokemon in Brazil"
+		},
+		{
 			"name": "linkedin-company-scraper",
 			"source": "./",
 			"skills": [

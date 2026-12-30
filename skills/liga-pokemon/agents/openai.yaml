@@ -1,0 +1,4 @@
+interface:
+  display_name: "LigaPokemon Scraper: Pokémon Prices"
+  short_description: "Pokémon card prices and listings from LigaPokemon in Brazil"
+  default_prompt: "Use $liga-pokemon to value my Pokémon card list with LigaPokemon prices."
