@@ -1,0 +1,4 @@
+interface:
+  display_name: "Webpage Diff Checker"
+  short_description: "Monitor webpage content, metadata, and link changes"
+  default_prompt: "Use $webpage-diff-checker to compare public webpages with saved baselines and report content, metadata, and link changes."

@@ -862,6 +862,14 @@
 			"description": "Scrape Wattpad stories, chapter text, authors, and emails."
 		},
 		{
+			"name": "webpage-diff-checker",
+			"source": "./",
+			"skills": [
+				"./skills/webpage-diff-checker"
+			],
+			"description": "Monitor webpage content, metadata, and link changes"
+		},
+		{
 			"name": "webpage-text-extractor",
 			"source": "./",
 			"skills": [

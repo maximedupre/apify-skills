@@ -113,6 +113,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [viewstats](skills/viewstats/SKILL.md) | Get Viewstats YouTube channel analytics via Apify |
 | [vk-posts-scraper](skills/vk-posts-scraper/SKILL.md) | Collect public VK posts and engagement |
 | [wattpad](skills/wattpad/SKILL.md) | Scrape Wattpad stories, chapter text, authors, and emails. |
+| [webpage-diff-checker](skills/webpage-diff-checker/SKILL.md) | Monitor webpage content, metadata, and link changes |
 | [webpage-text-extractor](skills/webpage-text-extractor/SKILL.md) | Extract clean text or Markdown from public webpages |
 | [website-emails-scraper](skills/website-emails-scraper/SKILL.md) | Find public contact emails and phones on websites |
 | [wechat-article-scraper](skills/wechat-article-scraper/SKILL.md) | Search and read public WeChat Official Account articles |
