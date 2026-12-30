@@ -78,6 +78,14 @@
 			"description": "Compare Blinkit prices and stock by area"
 		},
 		{
+			"name": "business-address-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/business-address-scraper"
+			],
+			"description": "Extract physical business addresses and UCC filings via Apify"
+		},
+		{
 			"name": "carsales-scraper",
 			"source": "./",
 			"skills": [

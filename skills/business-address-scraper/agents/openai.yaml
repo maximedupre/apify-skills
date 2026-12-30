@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Address Scraper"
+  short_description: "Extract physical business addresses and UCC filings via Apify"
+  default_prompt: "Use $business-address-scraper to find published physical business addresses for stripe.com."
