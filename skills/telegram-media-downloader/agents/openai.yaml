@@ -1,0 +1,4 @@
+interface:
+  display_name: "Telegram Media Downloader"
+  short_description: "Collect public Telegram media links and post details"
+  default_prompt: "Use $telegram-media-downloader to collect media links and source post details from public Telegram posts or channels."
