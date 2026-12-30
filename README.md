@@ -95,6 +95,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [telegram-media-downloader](skills/telegram-media-downloader/SKILL.md) | Collect public Telegram media links and post details |
 | [tickpick-tickets](skills/tickpick-tickets/SKILL.md) | Get TickPick event prices, dates, and ticket listings |
 | [tiktok-ads-library](skills/tiktok-ads-library/SKILL.md) | Search TikTok Ads Library ads and ad counts via Apify |
+| [tiktok-creative-center-scraper](skills/tiktok-creative-center-scraper/SKILL.md) | Collect TikTok Creative Center Top Ads, hashtags, and videos |
 | [tiktok-email-finder](skills/tiktok-email-finder/SKILL.md) | Find TikTok creators and their public contact emails |
 | [tiktok-live-recorder](skills/tiktok-live-recorder/SKILL.md) | Record TikTok LIVEs as MP4 parts or discover active broadcasts |
 | [tiktok-live-search-scraper](skills/tiktok-live-search-scraper/SKILL.md) | Find TikTok LIVE rooms and daily creator rankings |

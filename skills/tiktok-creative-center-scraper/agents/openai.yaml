@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok Creative Center Scraper"
+  short_description: "Collect TikTok Creative Center Top Ads, hashtags, and videos"
+  default_prompt: "Use $tiktok-creative-center-scraper to collect ranked public TikTok Creative Center Top Ads, trending hashtags, or trending videos."

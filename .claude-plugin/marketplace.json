@@ -718,6 +718,14 @@
 			"description": "Search TikTok Ads Library ads and ad counts via Apify"
 		},
 		{
+			"name": "tiktok-creative-center-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/tiktok-creative-center-scraper"
+			],
+			"description": "Collect TikTok Creative Center Top Ads, hashtags, and videos"
+		},
+		{
 			"name": "tiktok-email-finder",
 			"source": "./",
 			"skills": [
