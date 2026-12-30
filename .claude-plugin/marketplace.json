@@ -78,6 +78,14 @@
 			"description": "Compare Blinkit prices and stock by area"
 		},
 		{
+			"name": "carsales-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/carsales-scraper"
+			],
+			"description": "Collect Carsales listings and monitor search changes"
+		},
+		{
 			"name": "cashify",
 			"source": "./",
 			"skills": [

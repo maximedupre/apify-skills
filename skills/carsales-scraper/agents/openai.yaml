@@ -1,0 +1,4 @@
+interface:
+  display_name: "Carsales Scraper"
+  short_description: "Collect Carsales listings and monitor search changes"
+  default_prompt: "Use $carsales-scraper to collect Carsales vehicle listings for my comparison."
