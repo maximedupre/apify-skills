@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram B2B Email & Phone Scraper"
+  short_description: "Find Instagram leads with emails and phone numbers"
+  default_prompt: "Use $instagram-b2b-phone-number-scraper to find Instagram business leads with public phone numbers and emails."

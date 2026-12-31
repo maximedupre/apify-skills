@@ -366,6 +366,14 @@
 			"description": "Collect official HYROX race results, rankings, and split times."
 		},
 		{
+			"name": "instagram-b2b-phone-number-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/instagram-b2b-phone-number-scraper"
+			],
+			"description": "Find Instagram leads with emails and phone numbers"
+		},
+		{
 			"name": "instagram-comments-export",
 			"source": "./",
 			"skills": [
