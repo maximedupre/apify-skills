@@ -73,6 +73,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [offerup-marketplace](skills/offerup-marketplace/SKILL.md) | Collect and compare public OfferUp marketplace listings |
 | [onlyfans-downloader](skills/onlyfans-downloader/SKILL.md) | Get public OnlyFans media links and post details |
 | [opensea](skills/opensea/SKILL.md) | Compare NFT floor prices, sales, rarity and offers |
+| [opentable-resy-scraper](skills/opentable-resy-scraper/SKILL.md) | Collect restaurant profiles and dining availability |
 | [pinterest-video-downloader](skills/pinterest-video-downloader/SKILL.md) | Find Pinterest videos and direct media links |
 | [pornhub-downloader](skills/pornhub-downloader/SKILL.md) | Get public Pornhub video data and file download links |
 | [product-hunt-scraper](skills/product-hunt-scraper/SKILL.md) | Track Product Hunt launches and research products |

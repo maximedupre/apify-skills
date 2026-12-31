@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenTable + Resy Scraper - Restaurants, Ratings & Availability"
+  short_description: "Collect restaurant profiles and dining availability"
+  default_prompt: "Use $opentable-resy-scraper to research restaurants in my requested city and report their profiles and available reservation times."

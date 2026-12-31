@@ -542,6 +542,14 @@
 			"description": "Compare NFT floor prices, sales, rarity and offers"
 		},
 		{
+			"name": "opentable-resy-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/opentable-resy-scraper"
+			],
+			"description": "Collect restaurant profiles and dining availability"
+		},
+		{
 			"name": "pinterest-video-downloader",
 			"source": "./",
 			"skills": [
