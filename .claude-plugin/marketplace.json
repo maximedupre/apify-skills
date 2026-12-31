@@ -606,6 +606,14 @@
 			"description": "Get Rotten Tomatoes scores, details, and reviews"
 		},
 		{
+			"name": "rozee-pk-jobs-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/rozee-pk-jobs-scraper"
+			],
+			"description": "Scrape public Rozee.pk job listings by search or URLs."
+		},
+		{
 			"name": "scrape-instagram-likes",
 			"source": "./",
 			"skills": [

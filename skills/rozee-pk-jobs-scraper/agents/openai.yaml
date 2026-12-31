@@ -1,0 +1,4 @@
+interface:
+  display_name: "RozeePk Jobs Scraper"
+  short_description: "Scrape public Rozee.pk job listings by search or URLs."
+  default_prompt: "Use $rozee-pk-jobs-scraper to find software engineer jobs in Lahore on Rozee.pk."

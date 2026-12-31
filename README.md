@@ -81,6 +81,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [reddit-media-downloader](skills/reddit-media-downloader/SKILL.md) | Download Reddit videos, images, GIFs and galleries |
 | [reddit-scraper](skills/reddit-scraper/SKILL.md) | Scrape Reddit posts, comments, subreddits, users |
 | [rottentomatoes](skills/rottentomatoes/SKILL.md) | Get Rotten Tomatoes scores, details, and reviews |
+| [rozee-pk-jobs-scraper](skills/rozee-pk-jobs-scraper/SKILL.md) | Scrape public Rozee.pk job listings by search or URLs. |
 | [scrape-instagram-likes](skills/scrape-instagram-likes/SKILL.md) | Find who liked a post and compare post results |
 | [shein-products-scraper](skills/shein-products-scraper/SKILL.md) | Get SHEIN prices, stock, sizes, and fit data |
 | [simply-wall-street](skills/simply-wall-street/SKILL.md) | Collect stock reports and community research data |
