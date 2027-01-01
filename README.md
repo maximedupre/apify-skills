@@ -37,6 +37,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [etsy-products-and-shops](skills/etsy-products-and-shops/SKILL.md) | Get Etsy listings, prices, shops, and buyer reviews |
 | [facebook-media-downloader](skills/facebook-media-downloader/SKILL.md) | Get direct download links for public Facebook media |
 | [facebook-page-video-downloader](skills/facebook-page-video-downloader/SKILL.md) | Export public Facebook Page videos, Reels, and links |
+| [facebook-people-search](skills/facebook-people-search/SKILL.md) | Find public Facebook profiles by name, city, or keyword |
 | [facebook-user-posts-scraper](skills/facebook-user-posts-scraper/SKILL.md) | Scrape public Facebook posts from profiles, Pages, and URLs |
 | [farmacias-del-ahorro](skills/farmacias-del-ahorro/SKILL.md) | Collect Mexico pharmacy product prices and details |
 | [fazwaz-scraper](skills/fazwaz-scraper/SKILL.md) | Scrape Thai property listings for sale or rent from FazWaz |

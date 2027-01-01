@@ -1,0 +1,4 @@
+interface:
+  display_name: "Facebook People Search Scraper"
+  short_description: "Find public Facebook profiles by name, city, or keyword"
+  default_prompt: "Use $facebook-people-search to find public Facebook profiles that match a name and list their profile links."
