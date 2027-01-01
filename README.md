@@ -62,6 +62,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [instagram-reels-search-scraper](skills/instagram-reels-search-scraper/SKILL.md) | Search public Instagram Reels by keyword or hashtag |
 | [instagram-story-viewer](skills/instagram-story-viewer/SKILL.md) | Collect public Instagram Stories and Highlights via Apify |
 | [instagram-user-search-scraper](skills/instagram-user-search-scraper/SKILL.md) | Find public Instagram accounts by keyword with contact data |
+| [intercars](skills/intercars/SKILL.md) | Inter Cars UK part prices, stock, specs and alternatives |
 | [jefferson-parish-assessor](skills/jefferson-parish-assessor/SKILL.md) | Look up Jefferson Parish property assessor records |
 | [jumia-product-scraper](skills/jumia-product-scraper/SKILL.md) | Get Jumia prices, sellers, reviews, and price changes |
 | [kalshi-profile](skills/kalshi-profile/SKILL.md) | Kalshi event posts and public trader profile data |

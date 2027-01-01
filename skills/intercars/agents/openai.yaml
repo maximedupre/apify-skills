@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intercars"
+  short_description: "Inter Cars UK part prices, stock, specs and alternatives"
+  default_prompt: "Use $intercars to look up a car part on IC24.UK with its price, stock, and source-listed alternatives."

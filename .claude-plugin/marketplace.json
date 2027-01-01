@@ -454,6 +454,14 @@
 			"description": "Find public Instagram accounts by keyword with contact data"
 		},
 		{
+			"name": "intercars",
+			"source": "./",
+			"skills": [
+				"./skills/intercars"
+			],
+			"description": "Inter Cars UK part prices, stock, specs and alternatives"
+		},
+		{
 			"name": "jefferson-parish-assessor",
 			"source": "./",
 			"skills": [
