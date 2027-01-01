@@ -1,0 +1,4 @@
+interface:
+  display_name: "xHamster Downloader"
+  short_description: "Download public xHamster videos and photo galleries"
+  default_prompt: "Use $xhamster-downloader to get MP4 download links and details for the xHamster videos I paste."

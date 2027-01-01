@@ -1006,6 +1006,14 @@
 			"description": "Find X communities, their posts, members, and admins"
 		},
 		{
+			"name": "xhamster-downloader",
+			"source": "./",
+			"skills": [
+				"./skills/xhamster-downloader"
+			],
+			"description": "Download public xHamster videos and photo galleries"
+		},
+		{
 			"name": "xing-companies-scraper",
 			"source": "./",
 			"skills": [
