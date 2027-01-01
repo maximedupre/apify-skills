@@ -5,7 +5,7 @@ description: "Downloads public Stripchat saved videos and records active public 
 
 # Stripchat Video Downloader
 
-Run the Apify Actor `maximedupre~stripchat-video-downloader` with curl. It makes one MP4 file per saved video or live recording, stores the file in Apify storage, and writes one dataset item per file.
+Run the Apify Actor `maximedupre~stripchat-video-downloader` with curl. It makes one MP4 file per saved video or live recording, and stores the file in Apify storage.
 
 Only use it for media the user owns or has permission to save. It reads public pages only: it does not get paid, private, members-only, or account-gated videos.
 
@@ -44,7 +44,7 @@ Every use case uses these steps. The `APIFY_TOKEN` environment variable must be 
 
 4. Give the user each item's `downloadUrl`. To save the file locally, run `curl -sL -H "Authorization: Bearer $APIFY_TOKEN" -o <fileName> "<downloadUrl>"`.
 
-5. If the dataset is empty, read the run log to learn why each URL was skipped: `curl -s "https://api.apify.com/v2/actor-runs/<runId>/log" -H "Authorization: Bearer $APIFY_TOKEN"`. Lines that start with `⚠️ Skipping` name the URL and the reason.
+5. Read the run log, also when the dataset has items, because one URL or some videos of a model can fail while others succeed: `curl -s "https://api.apify.com/v2/actor-runs/<runId>/log" -H "Authorization: Bearer $APIFY_TOKEN"`. Tell the user each line that starts with `⚠️`: it says which URL gave no file or an incomplete result, and why.
 
 ## Input
 
@@ -54,13 +54,13 @@ Every use case uses these steps. The `APIFY_TOKEN` environment variable must be 
 | `savedVideoUrls` | List of `{"url": ...}` for saved video pages or model pages. Used with `savedVideos`. |
 | `liveStreamUrls` | List of `{"url": ...}` for model pages. Used with `liveStreams`. |
 | `captureDuration` | Seconds to record each live stream, 1 or more. Default `60`. |
-| `quality` | `best` (default) or a height such as `1080p`, `720p`, `480p`. |
+| `quality` | `best` (default) or a quality name such as `1080p`, `720p`, `480p`. |
 
 URLs can be on `stripchat.com`, `stripchat.global`, `stripchat.mov`, `xhamsterlive.com`, or a language subdomain of these, such as `https://de.stripchat.com/Model`.
 
 ## Output
 
-Each dataset item is one MP4 file. Main fields: `downloadUrl`, `fileName`, `fileSizeBytes`, `sourceUrl`, `creatorUsername`, `mediaKind` (`savedVideo` or `liveStream`), `quality`, `resolution`, `durationSeconds`, `isVr`. Saved videos can also have `videoId`, `title`, `thumbnailUrl`, `publishedAt`, `engagement.likeCount`, and `sourcePrice` (tokens). A field is left out when Stripchat does not give it. A URL that gives no file makes no item.
+Each dataset item is one MP4 file. Main fields: `downloadUrl`, `fileName`, `fileSizeBytes`, `sourceUrl`, `creatorUsername`, `mediaKind` (`savedVideo` or `liveStream`), `quality`, `resolution`, `isVr`. Saved videos can also have `videoId`, `title`, `thumbnailUrl`, `publishedAt`, `durationSeconds`, and `engagement.likeCount`. A field is left out when Stripchat does not give it. A URL that gives no file makes no item.
 
 ## Use case 1: Download one saved video
 
@@ -97,7 +97,7 @@ Use this when the user gives a model name or model page and wants that model's s
    ```
 
 3. Follow the run protocol with a larger `timeout`, such as `3600`, because each video is downloaded and converted.
-4. Tell the user that paid videos are not included; a model with only paid videos gives no item.
+4. When you report a model's videos, tell the user that paid and other non-public videos are left out with no `⚠️` line, so the files may not be all of the model's videos. If you set a specific `quality`, say that it can also leave videos out (see Gotchas). For a model with no item, or with a `⚠️` line, give the reason from the log instead of guessing, because a failed read does not mean the videos are paid.
 
 ## Use case 3: Record a live stream
 
@@ -115,14 +115,13 @@ Use this when the user wants to record a model who is live now.
    }
    ```
 
-3. Start the run with `timeout` at least `captureDuration` × number of URLs + 300, for example `?timeout=600` for one 300-second recording.
-4. Follow the rest of the run protocol. The file can be shorter than `captureDuration` when the show ends early; check `durationSeconds`.
+3. Start the run with `timeout` at least `captureDuration` + 900, for example `?timeout=1200` for a 300-second recording. The extra time covers the Actor's retries when Stripchat cannot be read, plus file preparation. Several URLs in one run record at the same time, so the number of URLs does not multiply the recording time.
+4. Follow the rest of the run protocol. The file can be shorter than `captureDuration` when the show ends early or Stripchat stops answering. When the exact length matters, check the file itself.
 
 ## Gotchas
 
-- Set the run `timeout`. A run that ends by timeout before the MP4 is stored gives no file for that URL, and live recordings need the full `captureDuration` plus time to set up and convert.
-- A chosen `quality` that Stripchat does not offer for a video skips that video. Use `best` unless the user asks for a size.
-- URLs in the list that does not match `target` are ignored. Put live URLs in `liveStreamUrls` and set `target` to `liveStreams`.
+- Set the run `timeout`. A run that ends by timeout before the MP4 is stored gives no file for that URL.
+- A chosen `quality` that Stripchat does not offer for a video skips that video. On a model page the log does not warn about this when other videos of the model are saved. Use `best` unless the user asks for a size.
 - Only model pages, `/<model>/profile`, `/<model>/videos`, and `/<model>/videos/<id>` paths are supported. Other paths, such as `/<model>/photos`, are skipped.
-- A run can end `FAILED` with "Stripchat could not be accessed" when no URL gave a file and Stripchat errors happened. For a live stream, check that the model is in a public show and start a new run.
-- You pay per saved file, and a skipped URL costs nothing; see the pricing link above.
+- A run ends `FAILED` with "Stripchat could not be accessed" when no URL gave a file because Stripchat could not be read. This does not show that the video is gone or the model offline, so start a new run later. The Actor retries before it gives up, so such a run can take over 10 minutes.
+- You pay per saved file, plus a start charge for each run, also when the run saves no file. A skipped URL adds no file charge; see the pricing link above.
