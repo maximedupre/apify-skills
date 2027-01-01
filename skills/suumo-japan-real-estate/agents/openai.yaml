@@ -1,0 +1,4 @@
+interface:
+  display_name: "SUUMO Japan Real Estate Scraper"
+  short_description: "Find rentals, homes, and land for sale in Japan"
+  default_prompt: "Use $suumo-japan-real-estate to shortlist SUUMO rentals in Tokyo within my budget."

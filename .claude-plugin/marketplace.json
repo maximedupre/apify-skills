@@ -758,6 +758,14 @@
 			"description": "Research Substack posts, newsletters, and comments"
 		},
 		{
+			"name": "suumo-japan-real-estate",
+			"source": "./",
+			"skills": [
+				"./skills/suumo-japan-real-estate"
+			],
+			"description": "Find rentals, homes, and land for sale in Japan"
+		},
+		{
 			"name": "telegram-media-downloader",
 			"source": "./",
 			"skills": [
