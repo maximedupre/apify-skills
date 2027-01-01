@@ -1,0 +1,4 @@
+interface:
+  display_name: "Barchart Scraper: Quotes, Options & Futures"
+  short_description: "Fetch Barchart quotes, options, flow, and financial news."
+  default_prompt: "Use $barchart to pull Barchart market quotes, options data, or financial news."

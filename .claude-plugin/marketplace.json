@@ -38,6 +38,14 @@
 			"description": "Scrape Baidu Tieba threads, replies, and forum stats"
 		},
 		{
+			"name": "barchart",
+			"source": "./",
+			"skills": [
+				"./skills/barchart"
+			],
+			"description": "Fetch Barchart quotes, options, flow, and financial news."
+		},
+		{
 			"name": "bark-scraper",
 			"source": "./",
 			"skills": [
