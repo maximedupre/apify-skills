@@ -558,6 +558,14 @@
 			"description": "Collect Naver Place reviews, ratings, and blog posts"
 		},
 		{
+			"name": "nettivene",
+			"source": "./",
+			"skills": [
+				"./skills/nettivene"
+			],
+			"description": "Collect boat ads and dealers from Finland's Nettivene"
+		},
+		{
 			"name": "offerup-marketplace",
 			"source": "./",
 			"skills": [

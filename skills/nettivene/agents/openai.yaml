@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nettivene Scraper: Boats, Sailboats, Jet Skis, Engines"
+  short_description: "Collect boat ads and dealers from Finland's Nettivene"
+  default_prompt: "Use $nettivene to find boats for sale on Nettivene that match my budget and needs."

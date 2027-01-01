@@ -75,6 +75,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [mumsnet-scraper](skills/mumsnet-scraper/SKILL.md) | Get Mumsnet Talk threads and posts by keyword, board, or link |
 | [naver-blog](skills/naver-blog/SKILL.md) | Collect Naver Blog posts, comments, and blogger profiles |
 | [naver-place-reviews](skills/naver-place-reviews/SKILL.md) | Collect Naver Place reviews, ratings, and blog posts |
+| [nettivene](skills/nettivene/SKILL.md) | Collect boat ads and dealers from Finland's Nettivene |
 | [offerup-marketplace](skills/offerup-marketplace/SKILL.md) | Collect and compare public OfferUp marketplace listings |
 | [onlyfans-downloader](skills/onlyfans-downloader/SKILL.md) | Get public OnlyFans media links and post details |
 | [opensea](skills/opensea/SKILL.md) | Compare NFT floor prices, sales, rarity and offers |
