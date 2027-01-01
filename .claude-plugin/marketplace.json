@@ -86,6 +86,14 @@
 			"description": "Compare Blinkit prices and stock by area"
 		},
 		{
+			"name": "boardgameoracle",
+			"source": "./",
+			"skills": [
+				"./skills/boardgameoracle"
+			],
+			"description": "Compare board game prices and deals across stores"
+		},
+		{
 			"name": "business-address-scraper",
 			"source": "./",
 			"skills": [

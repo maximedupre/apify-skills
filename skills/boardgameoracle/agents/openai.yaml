@@ -1,0 +1,4 @@
+interface:
+  display_name: "Board Game Oracle Scraper - Board Game Price Comparison"
+  short_description: "Compare board game prices and deals across stores"
+  default_prompt: "Use $boardgameoracle to find the cheapest in-stock offer for a board game."
