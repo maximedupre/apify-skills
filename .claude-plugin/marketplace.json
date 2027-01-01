@@ -774,6 +774,14 @@
 			"description": "Find rentals, homes, and land for sale in Japan"
 		},
 		{
+			"name": "telegram-info-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/telegram-info-scraper"
+			],
+			"description": "Look up public Telegram profiles, channels, groups, and bots"
+		},
+		{
 			"name": "telegram-media-downloader",
 			"source": "./",
 			"skills": [

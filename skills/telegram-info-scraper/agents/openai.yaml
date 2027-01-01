@@ -1,0 +1,4 @@
+interface:
+  display_name: "Telegram Info Scraper"
+  short_description: "Look up public Telegram profiles, channels, groups, and bots"
+  default_prompt: "Use $telegram-info-scraper to look up these Telegram usernames and links."
