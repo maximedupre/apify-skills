@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Maps Scraper | Leads with Emails & Phone Numbers"
+  short_description: "Local business leads with phones and emails from Google Maps"
+  default_prompt: "Use $google-maps-phone-number-scraper to build a list of local business leads with phone numbers from Google Maps."

@@ -46,6 +46,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [freelancer-profile-scraper](skills/freelancer-profile-scraper/SKILL.md) | Find public freelancer profiles across three marketplaces |
 | [github-scraper](skills/github-scraper/SKILL.md) | Get GitHub repos, trending, profiles, and contributor emails |
 | [google-drive-downloader](skills/google-drive-downloader/SKILL.md) | Preview or download public Google Drive folders |
+| [google-maps-phone-number-scraper](skills/google-maps-phone-number-scraper/SKILL.md) | Local business leads with phones and emails from Google Maps |
 | [google-maps-shared-list-scraper](skills/google-maps-shared-list-scraper/SKILL.md) | Export places from public Google Maps shared lists |
 | [google-rank-tracking](skills/google-rank-tracking/SKILL.md) | Check Google and Maps rankings for sites and businesses |
 | [handshake-jobs-scraper](skills/handshake-jobs-scraper/SKILL.md) | Collect public Handshake jobs, pay, and employers |

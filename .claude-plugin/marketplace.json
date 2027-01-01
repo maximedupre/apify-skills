@@ -326,6 +326,14 @@
 			"description": "Preview or download public Google Drive folders"
 		},
 		{
+			"name": "google-maps-phone-number-scraper",
+			"source": "./",
+			"skills": [
+				"./skills/google-maps-phone-number-scraper"
+			],
+			"description": "Local business leads with phones and emails from Google Maps"
+		},
+		{
 			"name": "google-maps-shared-list-scraper",
 			"source": "./",
 			"skills": [
