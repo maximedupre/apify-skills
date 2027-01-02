@@ -1110,6 +1110,14 @@
 			"description": "Track Yelp ratings, compare locations, and review feedback"
 		},
 		{
+			"name": "yespornplease-downloader",
+			"source": "./",
+			"skills": [
+				"./skills/yespornplease-downloader"
+			],
+			"description": "Extract YesPornPlease MP4 links and metadata via Apify"
+		},
+		{
 			"name": "youtube-4k-videos",
 			"source": "./",
 			"skills": [

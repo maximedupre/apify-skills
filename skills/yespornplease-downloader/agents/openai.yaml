@@ -1,0 +1,4 @@
+interface:
+  display_name: "YesPornPlease Downloader"
+  short_description: "Extract YesPornPlease MP4 links and metadata via Apify"
+  default_prompt: "Use $yespornplease-downloader to extract direct MP4 links and metadata from these public YesPornPlease scene URLs."
