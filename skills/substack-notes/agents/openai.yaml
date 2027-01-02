@@ -1,0 +1,4 @@
+interface:
+  display_name: "Substack Notes Search and Author Monitor"
+  short_description: "Search Substack Notes and monitor authors and mentions"
+  default_prompt: "Use $substack-notes to find public Substack Notes about a topic and summarize the most liked ones."

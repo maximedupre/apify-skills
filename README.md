@@ -106,6 +106,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [storygraph](skills/storygraph/SKILL.md) | Scrape StoryGraph ratings, moods and warnings |
 | [stripchat-video-downloader](skills/stripchat-video-downloader/SKILL.md) | Download Stripchat saved videos or record live streams as MP4 |
 | [substack-api](skills/substack-api/SKILL.md) | Research Substack posts, newsletters, and comments |
+| [substack-notes](skills/substack-notes/SKILL.md) | Search Substack Notes and monitor authors and mentions |
 | [suumo-japan-real-estate](skills/suumo-japan-real-estate/SKILL.md) | Find rentals, homes, and land for sale in Japan |
 | [telegram-info-scraper](skills/telegram-info-scraper/SKILL.md) | Look up public Telegram profiles, channels, groups, and bots |
 | [telegram-media-downloader](skills/telegram-media-downloader/SKILL.md) | Collect public Telegram media links and post details |

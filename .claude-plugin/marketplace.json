@@ -806,6 +806,14 @@
 			"description": "Research Substack posts, newsletters, and comments"
 		},
 		{
+			"name": "substack-notes",
+			"source": "./",
+			"skills": [
+				"./skills/substack-notes"
+			],
+			"description": "Search Substack Notes and monitor authors and mentions"
+		},
+		{
 			"name": "suumo-japan-real-estate",
 			"source": "./",
 			"skills": [
