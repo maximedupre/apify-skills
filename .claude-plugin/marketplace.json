@@ -198,6 +198,14 @@
 			"description": "Check live Dewu prices, sizes, and buyer reviews"
 		},
 		{
+			"name": "dns-propagation-checker",
+			"source": "./",
+			"skills": [
+				"./skills/dns-propagation-checker"
+			],
+			"description": "Check DNS changes across many DNS servers"
+		},
+		{
 			"name": "dogtime",
 			"source": "./",
 			"skills": [

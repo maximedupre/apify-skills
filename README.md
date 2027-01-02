@@ -30,6 +30,7 @@ Skills that let your AI agent get data from the web with Apify Actors.
 | [crypto-twitter-tracker](skills/crypto-twitter-tracker/SKILL.md) | Track crypto posts, follows, and accounts on X |
 | [dat-freight-rates](skills/dat-freight-rates/SKILL.md) | DAT rates per mile, load-to-truck ratios, and diesel |
 | [dewu-price](skills/dewu-price/SKILL.md) | Check live Dewu prices, sizes, and buyer reviews |
+| [dns-propagation-checker](skills/dns-propagation-checker/SKILL.md) | Check DNS changes across many DNS servers |
 | [dogtime](skills/dogtime/SKILL.md) | Compare dog breed traits or collect DogTime profiles |
 | [douyin-creator-profiles](skills/douyin-creator-profiles/SKILL.md) | Collect public Douyin creator profiles and posts |
 | [eksi-sozluk-scraper](skills/eksi-sozluk-scraper/SKILL.md) | Scrape Eksi Sozluk entries, topics, and author profiles. |

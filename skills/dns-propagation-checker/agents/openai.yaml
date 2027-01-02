@@ -1,0 +1,4 @@
+interface:
+  display_name: "DNS Propagation Checker"
+  short_description: "Check DNS changes across many DNS servers"
+  default_prompt: "Use $dns-propagation-checker to confirm that my DNS change has reached public DNS servers."
